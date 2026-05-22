@@ -1,0 +1,581 @@
+{
+  "chapter_id": "ch_000003",
+  "chapter_no": 3,
+  "title": "三 救难",
+  "summary": "劳德诺讲述青城派与福威镖局的恩怨，指出余沧海灭门福威镖局不仅为报长青子败剑之仇，更旨在夺取辟邪剑谱。定逸师太寻令狐冲至茶馆，误认其掳走仪琳，怒抓岳灵珊。群雄聚于刘正风府，天松道人重伤、迟百城丧命于田伯光刀下，天门道人怒责令狐冲。仪琳现身讲述被田伯光掳走、令狐冲舍身相救的经过，令狐冲为保其清白自称劳德诺。罗人杰尸体被抬入，余沧海质问劳德诺。仪琳称令狐冲因救她重伤后被罗人杰杀害，并转述令狐冲在回雁楼为逼她离开而称“一见尼姑逢赌必输”，定逸大怒掌掴劳德诺。",
+  "one_sentence": "仪琳在刘府讲述令狐冲舍身相救并冒名顶替的经过，并称令狐冲已死，令狐冲与田伯光、青城派的冲突真相逐渐浮出水面。",
+  "characters": [
+    {
+      "name": "令狐冲",
+      "aliases": [
+        "劳德诺",
+        "大师哥"
+      ],
+      "role_in_chapter": "被指掳走仪琳、与田伯光结交，实则舍身救仪琳，据仪琳称已死",
+      "description": "华山派大弟子，为救仪琳不惜重伤，冒充劳德诺以保全其名节",
+      "first_appearance_in_chapter": false,
+      "evidence": [
+        "令狐冲这畜生，居然去跟田伯光这等恶徒为伍",
+        "老夫姓劳，名叫劳德诺！"
+      ]
+    },
+    {
+      "name": "仪琳",
+      "aliases": [
+        "小师父"
+      ],
+      "role_in_chapter": "讲述被田伯光掳走及令狐冲相救的经过",
+      "description": "恒山派小尼姑，清秀绝俗，纯真善良，坚信令狐冲是好人",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "一个小尼姑悄步走进花厅，但见她清秀绝俗，容色照人"
+      ]
+    },
+    {
+      "name": "劳德诺",
+      "aliases": [
+        "二师哥"
+      ],
+      "role_in_chapter": "讲述青城派与福威镖局恩怨，被余沧海质问",
+      "description": "华山派二弟子，带艺投师，年纪较大",
+      "first_appearance_in_chapter": false,
+      "evidence": [
+        "劳德诺又道：‘当时我问师父’"
+      ]
+    },
+    {
+      "name": "余沧海",
+      "aliases": [
+        "余观主"
+      ],
+      "role_in_chapter": "为徒报仇并质问华山派，意图夺取剑谱",
+      "description": "青城派掌门，心高气傲，城府甚深",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "余沧海城府甚深，谋定后动"
+      ]
+    },
+    {
+      "name": "定逸师太",
+      "aliases": [
+        "师叔"
+      ],
+      "role_in_chapter": "寻找仪琳，怒责华山派，听取仪琳讲述",
+      "description": "恒山派白云庵庵主，性格刚猛，脾气暴躁",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "定逸性格刚猛，平日连大师姊定静、掌门师姊定闲，也都容让她三分"
+      ]
+    },
+    {
+      "name": "岳灵珊",
+      "aliases": [
+        "灵珊",
+        "小师妹"
+      ],
+      "role_in_chapter": "被定逸抓走作为交换仪琳的筹码",
+      "description": "华山派女弟子，机灵胆大，曾乔装探查福威镖局",
+      "first_appearance_in_chapter": false,
+      "evidence": [
+        "定逸喝道：‘你们华山派掳了我仪琳去，我也掳你们华山派一个女弟子作抵。’"
+      ]
+    },
+    {
+      "name": "林平之",
+      "aliases": [
+        "林少镖头"
+      ],
+      "role_in_chapter": "偷听华山派讲述，潜入刘府寻找父母",
+      "description": "福威镖局少主，家破人亡，忍辱负重",
+      "first_appearance_in_chapter": false,
+      "evidence": [
+        "林平之大着胆子，走到门口"
+      ]
+    },
+    {
+      "name": "田伯光",
+      "aliases": [
+        "万里独行"
+      ],
+      "role_in_chapter": "掳走仪琳的淫贼，与令狐冲交手",
+      "description": "轻功独步天下，淫贼，刀法了得",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "万里独行田伯光贻害江湖"
+      ]
+    },
+    {
+      "name": "刘正风",
+      "aliases": [
+        "刘三爷"
+      ],
+      "role_in_chapter": "刘府主人，出面调解定逸与余沧海的冲突",
+      "description": "衡山派高手，为人圆滑客气",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "下首主位坐着个身穿酱色茧绸袍子、矮矮胖胖、犹如财主模样的中年人，正是主人刘正风"
+      ]
+    },
+    {
+      "name": "天门道人",
+      "aliases": [],
+      "role_in_chapter": "因师弟重伤、徒弟被杀而怒责令狐冲",
+      "description": "泰山派掌门，脾气火爆",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "那红脸道人是泰山派的掌门天门道人"
+      ]
+    },
+    {
+      "name": "何三七",
+      "aliases": [],
+      "role_in_chapter": "卖馄饨的高人，接住梁发，索要馄饨钱",
+      "description": "雁荡山高手，自甘淡泊，以卖馄饨为生",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "原来雁荡山何师伯到了"
+      ]
+    },
+    {
+      "name": "罗人杰",
+      "aliases": [],
+      "role_in_chapter": "被令狐冲所杀的青城派弟子",
+      "description": "青城派“英雄豪杰”四大弟子之一",
+      "first_appearance_in_chapter": true,
+      "evidence": [
+        "原来是罗人杰罗师兄"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "name": "衡山城刘府",
+      "type": "建筑",
+      "description": "刘正风府邸，群雄聚会之所，仪琳讲述经过之地",
+      "evidence": [
+        "左首一座大宅，门口点着四盏大灯笼"
+      ]
+    },
+    {
+      "name": "回雁楼",
+      "type": "建筑",
+      "description": "衡阳城内酒楼，令狐冲、田伯光、仪琳饮酒处",
+      "evidence": [
+        "那酒楼叫做什么回雁楼"
+      ]
+    },
+    {
+      "name": "山洞",
+      "type": "其他",
+      "description": "田伯光囚禁仪琳、令狐冲舍身相救之处",
+      "evidence": [
+        "那人将我身子提起，走了几丈，放入一个山洞"
+      ]
+    }
+  ],
+  "organizations": [
+    {
+      "name": "华山派",
+      "type": "门派",
+      "description": "令狐冲所属门派，因令狐冲之事受恒山、泰山派责难",
+      "members_mentioned": [
+        "令狐冲",
+        "劳德诺",
+        "岳灵珊",
+        "梁发"
+      ],
+      "evidence": [
+        "你们华山派掳了我仪琳去"
+      ]
+    },
+    {
+      "name": "青城派",
+      "type": "门派",
+      "description": "为报上代之仇及夺取剑谱灭门福威镖局",
+      "members_mentioned": [
+        "余沧海",
+        "罗人杰",
+        "方人智",
+        "于人豪"
+      ],
+      "evidence": [
+        "余观主要报此仇，只有去找林远图的儿子林仲雄"
+      ]
+    },
+    {
+      "name": "恒山派",
+      "type": "门派",
+      "description": "仪琳所属门派，定逸师太为寻徒弟大闹茶馆",
+      "members_mentioned": [
+        "定逸师太",
+        "仪琳",
+        "仪光"
+      ],
+      "evidence": [
+        "恒山派是五岳剑派之一"
+      ]
+    },
+    {
+      "name": "泰山派",
+      "type": "门派",
+      "description": "天门道人所属门派，弟子被田伯光杀伤",
+      "members_mentioned": [
+        "天门道人",
+        "天松道人",
+        "迟百城"
+      ],
+      "evidence": [
+        "泰山派的天松道人受了重伤"
+      ]
+    },
+    {
+      "name": "福威镖局",
+      "type": "镖局",
+      "description": "被青城派灭门并占据，青城派在其中大肆搜查剑谱",
+      "members_mentioned": [
+        "林震南",
+        "林平之"
+      ],
+      "evidence": [
+        "这福威镖局算是叫他青城派给占啦"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "name": "辟邪剑谱",
+      "type": "秘籍",
+      "owner_or_holder": "",
+      "description": "余沧海志在必得的秘籍，青城派翻遍福威镖局未果",
+      "evidence": [
+        "余观主……主旨却是在得那部剑谱"
+      ]
+    },
+    {
+      "name": "天香断续胶",
+      "type": "药物",
+      "owner_or_holder": "仪琳",
+      "description": "治伤灵药，仪琳欲取给令狐冲治伤",
+      "evidence": [
+        "我有‘天香断续胶’"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "辟邪剑法",
+      "type": "剑法",
+      "users": [
+        "林远图",
+        "林震南"
+      ],
+      "description": "林家祖传剑法，招式平平无奇但暗藏奥妙，余沧海欲得其诀窍",
+      "evidence": [
+        "这七十二路剑法看似平平无奇，中间却藏有许多旁人猜测不透的奥妙"
+      ]
+    },
+    {
+      "name": "青城派剑法",
+      "type": "剑法",
+      "users": [
+        "劳德诺",
+        "方人智",
+        "于人豪"
+      ],
+      "description": "劳德诺曾用其一招‘鸿飞冥冥’绞飞方于二人长剑",
+      "evidence": [
+        "只一招‘鸿飞冥冥’，便将他二人的长剑绞得飞上了天"
+      ]
+    },
+    {
+      "name": "金针渡劫",
+      "type": "剑法",
+      "users": [
+        "仪琳"
+      ],
+      "description": "仪琳对田伯光使出的剑招",
+      "evidence": [
+        "我使的是一招‘金针渡劫’"
+      ]
+    }
+  ],
+  "realms": [
+    {
+      "name": "英雄豪杰",
+      "type": "排名",
+      "description": "青城派四大弟子的合称，罗人杰为其中之一",
+      "related_entities": [
+        "青城派",
+        "罗人杰"
+      ],
+      "evidence": [
+        "死者又是本门‘英雄豪杰’四大弟子之一的罗人杰"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "event_001",
+      "title": "劳德诺讲述青城派与福威镖局恩怨",
+      "event_type": "揭密",
+      "participants": [
+        "劳德诺"
+      ],
+      "location": "茶馆",
+      "summary": "劳德诺讲述长青子败于林远图辟邪剑法，余沧海为报仇及夺取剑谱灭门福威镖局，并大肆搜查剑谱未果。",
+      "impact": "揭示青城派灭门动机不仅是报仇，更是为了剑谱诀窍。",
+      "evidence": [
+        "余观主要报此仇……主旨却是在得那部剑谱"
+      ]
+    },
+    {
+      "event_id": "event_002",
+      "title": "定逸师太茶馆寻令狐冲",
+      "event_type": "冲突",
+      "participants": [
+        "定逸师太",
+        "岳灵珊",
+        "劳德诺",
+        "梁发"
+      ],
+      "location": "茶馆",
+      "summary": "定逸师太寻令狐冲不果，抓走岳灵珊作抵，击飞劳德诺和梁发。",
+      "impact": "加剧恒山派与华山派的误会与冲突。",
+      "evidence": [
+        "你们华山派掳了我仪琳去，我也掳你们华山派一个女弟子作抵"
+      ]
+    },
+    {
+      "event_id": "event_003",
+      "title": "群雄聚刘府",
+      "event_type": "相遇",
+      "participants": [
+        "刘正风",
+        "天门道人",
+        "余沧海",
+        "林平之"
+      ],
+      "location": "衡山城刘府",
+      "summary": "群雄齐聚刘正风府，林平之混入其中，天松道人重伤、迟百城尸体被抬入。",
+      "impact": "引出田伯光杀人伤人及令狐冲结交淫贼的指控。",
+      "evidence": [
+        "泰山派的天松道人受了重伤，还有一个是谁？"
+      ]
+    },
+    {
+      "event_id": "event_004",
+      "title": "仪琳讲述被掳与被救经过",
+      "event_type": "揭密",
+      "participants": [
+        "仪琳",
+        "令狐冲",
+        "田伯光"
+      ],
+      "location": "衡山城刘府",
+      "summary": "仪琳讲述被田伯光掳走，令狐冲舍身相救，为保其名节自称劳德诺，并骂她逼她离开。",
+      "impact": "澄清令狐冲并非与田伯光同流合污，而是舍己救人的侠义之士。",
+      "evidence": [
+        "五岳剑派，同气连枝。师妹有难，岂能不救？"
+      ]
+    },
+    {
+      "event_id": "event_005",
+      "title": "余沧海质问劳德诺",
+      "event_type": "冲突",
+      "participants": [
+        "余沧海",
+        "劳德诺"
+      ],
+      "location": "衡山城刘府",
+      "summary": "余沧海见罗人杰尸体插着令狐冲之剑，质问劳德诺剑法招数，并将其推撞至墙上。",
+      "impact": "青城派与华山派矛盾激化。",
+      "evidence": [
+        "这一剑斜刺而上，是贵派华山剑法的什么招数？"
+      ]
+    },
+    {
+      "event_id": "event_006",
+      "title": "仪琳证实令狐冲已死",
+      "event_type": "揭密",
+      "participants": [
+        "仪琳"
+      ],
+      "location": "衡山城刘府",
+      "summary": "仪琳称令狐冲因救她身受重伤，被青城派罗人杰害死。",
+      "impact": "令狐冲生死成谜，引发众人震惊。",
+      "evidence": [
+        "令狐师兄？他……他已经死了！"
+      ]
+    }
+  ],
+  "relationship_changes": [
+    {
+      "subject": "令狐冲",
+      "object": "仪琳",
+      "relation_before": "素不相识",
+      "relation_after": "救命恩人与被救者",
+      "reason": "令狐冲舍命从田伯光手中救出仪琳",
+      "evidence": [
+        "令狐师兄跟我素不相识，居然不顾自己安危，挺身而出，前来救我"
+      ]
+    },
+    {
+      "subject": "华山派",
+      "object": "恒山派",
+      "relation_before": "同门盟友",
+      "relation_after": "产生误会与嫌隙",
+      "reason": "误传令狐冲掳走仪琳并与田伯光同流合污",
+      "evidence": [
+        "你们华山派掳了我仪琳去，我也掳你们华山派一个女弟子作抵"
+      ]
+    }
+  ],
+  "foreshadowing": [
+    {
+      "title": "辟邪剑谱的下落",
+      "description": "青城派翻遍福威镖局一无所获，剑谱究竟藏在何处",
+      "possible_direction": "剑谱可能被林家父母带走或藏于隐秘之处",
+      "evidence": [
+        "眼见他们忙得满头大汗，摆明了是劳而无功"
+      ]
+    },
+    {
+      "title": "令狐冲的生死",
+      "description": "仪琳称令狐冲已死，但未见尸首，且死因细节存疑",
+      "possible_direction": "令狐冲可能未死，或以某种方式脱险",
+      "evidence": [
+        "他杀人之后，又为什么不拔出长剑，故意留下证据？"
+      ]
+    },
+    {
+      "title": "令狐冲杀罗人杰的真相",
+      "description": "罗人杰死于令狐冲剑下，但仪琳称是罗人杰害死令狐冲，其中细节尚未完全揭开",
+      "possible_direction": "令狐冲可能是在重伤下反击或仪琳有所隐瞒",
+      "evidence": [
+        "令狐师兄因为身受重伤，才会给青城派那恶人罗人杰害死"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "parties": [
+        "青城派",
+        "福威镖局"
+      ],
+      "conflict_type": "门派恩怨",
+      "description": "青城派为报上代败剑之仇并夺取辟邪剑谱，灭门福威镖局",
+      "status": "升级",
+      "evidence": [
+        "余观主要报此仇……主旨却是在得那部剑谱"
+      ]
+    },
+    {
+      "parties": [
+        "恒山派",
+        "华山派"
+      ],
+      "conflict_type": "误会",
+      "description": "定逸师太误以为令狐冲掳走仪琳并结交淫贼，与华山派发生冲突",
+      "status": "暂缓",
+      "evidence": [
+        "定逸怒道：‘我来替你们管师兄的吗？’突然伸手，抓住了灵珊的手腕"
+      ]
+    },
+    {
+      "parties": [
+        "令狐冲",
+        "田伯光"
+      ],
+      "conflict_type": "武力",
+      "description": "令狐冲为救仪琳与田伯光在山洞和回雁楼多次交手",
+      "status": "未解决",
+      "evidence": [
+        "两人交手数合。令狐师兄‘啊’的一声叫，又受了伤"
+      ]
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "迟百城",
+      "change_type": "死亡",
+      "before": "存活",
+      "after": "死亡",
+      "reason": "在回雁楼挑战田伯光被杀",
+      "evidence": [
+        "迟百城贤侄……不幸竟给田伯光杀了"
+      ]
+    },
+    {
+      "entity": "天松道人",
+      "change_type": "受伤",
+      "before": "完好",
+      "after": "重伤",
+      "reason": "与田伯光交手被砍中胸口",
+      "evidence": [
+        "天松道人受了重伤"
+      ]
+    },
+    {
+      "entity": "罗人杰",
+      "change_type": "死亡",
+      "before": "存活",
+      "after": "死亡",
+      "reason": "被令狐冲一剑自小腹刺入致死",
+      "evidence": [
+        "尸首腹部插着一柄利剑……原来是罗人杰罗师兄"
+      ]
+    },
+    {
+      "entity": "令狐冲",
+      "change_type": "失踪",
+      "before": "活跃于江湖",
+      "after": "下落不明（仪琳称已死）",
+      "reason": "为救仪琳身受重伤，据仪琳称被罗人杰害死",
+      "evidence": [
+        "令狐师兄？他……他已经死了！"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "quote": "长青子少年之时，曾栽在林远图的辟邪剑下",
+      "reason": "说明青城派与福威镖局结怨的根源"
+    },
+    {
+      "quote": "余观主……主旨却是在得那部剑谱",
+      "reason": "揭示余沧海灭门福威镖局的真正目的"
+    },
+    {
+      "quote": "五岳剑派，同气连枝。师妹有难，岂能不救？",
+      "reason": "令狐冲舍身救仪琳的动机"
+    },
+    {
+      "quote": "老夫姓劳，名叫劳德诺！",
+      "reason": "令狐冲为保仪琳清白冒充师弟"
+    },
+    {
+      "quote": "一见尼姑，逢赌必输",
+      "reason": "令狐冲为逼仪琳离开而编造的借口"
+    },
+    {
+      "quote": "令狐师兄？他……他已经死了！",
+      "reason": "仪琳证实令狐冲死讯"
+    },
+    {
+      "quote": "这一剑斜刺而上，是贵派华山剑法的什么招数？",
+      "reason": "余沧海质疑令狐冲杀人招式"
+    },
+    {
+      "quote": "咱们若能再挨得半个时辰……咱们索性冒险，进山洞躲一躲",
+      "reason": "令狐冲在山洞中机智应对田伯光"
+    },
+    {
+      "quote": "那恶人田伯光只是逼我，伸手扯我衣裳",
+      "reason": "田伯光对仪琳的威胁"
+    },
+    {
+      "quote": "这小子想得周到",
+      "reason": "定逸师太理解令狐冲冒充劳德诺的苦心"
+    }
+  ]
+}

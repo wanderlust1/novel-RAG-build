@@ -1,0 +1,1239 @@
+[
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0004",
+      "char_0018"
+    ],
+    "names": [
+      "不戒和尚",
+      "任我行"
+    ],
+    "mention_counts": [
+      5,
+      9
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:爹爹 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0013",
+      "char_0028"
+    ],
+    "names": [
+      "令狐冲",
+      "劳德诺"
+    ],
+    "mention_counts": [
+      38,
+      10
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0013",
+      "char_0036"
+    ],
+    "names": [
+      "令狐冲",
+      "吴天德"
+    ],
+    "mention_counts": [
+      38,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0013",
+      "char_0042"
+    ],
+    "names": [
+      "令狐冲",
+      "定闲师太"
+    ],
+    "mention_counts": [
+      38,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:掌门师叔 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0016",
+      "char_0048"
+    ],
+    "names": [
+      "仪琳",
+      "岳灵珊"
+    ],
+    "mention_counts": [
+      16,
+      21
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:小师妹 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0017",
+      "char_0018"
+    ],
+    "names": [
+      "任姓前辈",
+      "任我行"
+    ],
+    "mention_counts": [
+      1,
+      9
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:任先生, 任老先生 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0019",
+      "char_0096"
+    ],
+    "names": [
+      "任盈盈",
+      "盈盈"
+    ],
+    "mention_counts": [
+      11,
+      5
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link",
+      "manual_review_pair"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0023",
+      "char_0024"
+    ],
+    "names": [
+      "冲虚",
+      "冲虚道人"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0023",
+      "char_0025"
+    ],
+    "names": [
+      "冲虚",
+      "冲虚道长"
+    ],
+    "mention_counts": [
+      2,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0024",
+      "char_0025"
+    ],
+    "names": [
+      "冲虚道人",
+      "冲虚道长"
+    ],
+    "mention_counts": [
+      2,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0035",
+      "char_0073"
+    ],
+    "names": [
+      "向问天",
+      "桃根仙"
+    ],
+    "mention_counts": [
+      11,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:大哥 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0035",
+      "char_0133"
+    ],
+    "names": [
+      "向问天",
+      "黄钟公"
+    ],
+    "mention_counts": [
+      11,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:大哥 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0040",
+      "char_0047"
+    ],
+    "names": [
+      "宁中则",
+      "岳夫人"
+    ],
+    "mention_counts": [
+      2,
+      12
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link",
+      "manual_review_pair"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0041",
+      "char_0043"
+    ],
+    "names": [
+      "定逸师太",
+      "定静师太"
+    ],
+    "mention_counts": [
+      7,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:师太 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0048",
+      "char_0066"
+    ],
+    "names": [
+      "岳灵珊",
+      "林夫人"
+    ],
+    "mention_counts": [
+      21,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0055",
+      "char_0056"
+    ],
+    "names": [
+      "方证",
+      "方证大师"
+    ],
+    "mention_counts": [
+      3,
+      6
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0055",
+      "char_0057"
+    ],
+    "names": [
+      "方证",
+      "方证方丈"
+    ],
+    "mention_counts": [
+      3,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0056",
+      "char_0057"
+    ],
+    "names": [
+      "方证大师",
+      "方证方丈"
+    ],
+    "mention_counts": [
+      6,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0069",
+      "char_0071"
+    ],
+    "names": [
+      "桃叶仙",
+      "桃干仙"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0069",
+      "char_0072"
+    ],
+    "names": [
+      "桃叶仙",
+      "桃枝仙"
+    ],
+    "mention_counts": [
+      2,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0069",
+      "char_0073"
+    ],
+    "names": [
+      "桃叶仙",
+      "桃根仙"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0069",
+      "char_0074"
+    ],
+    "names": [
+      "桃叶仙",
+      "桃花仙"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0069",
+      "char_0075"
+    ],
+    "names": [
+      "桃叶仙",
+      "桃谷六仙"
+    ],
+    "mention_counts": [
+      2,
+      7
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0070",
+      "char_0075"
+    ],
+    "names": [
+      "桃实仙",
+      "桃谷六仙"
+    ],
+    "mention_counts": [
+      2,
+      7
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0071",
+      "char_0072"
+    ],
+    "names": [
+      "桃干仙",
+      "桃枝仙"
+    ],
+    "mention_counts": [
+      2,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0071",
+      "char_0073"
+    ],
+    "names": [
+      "桃干仙",
+      "桃根仙"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0071",
+      "char_0074"
+    ],
+    "names": [
+      "桃干仙",
+      "桃花仙"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0071",
+      "char_0075"
+    ],
+    "names": [
+      "桃干仙",
+      "桃谷六仙"
+    ],
+    "mention_counts": [
+      2,
+      7
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0071",
+      "char_0134"
+    ],
+    "names": [
+      "桃干仙",
+      "黑白子"
+    ],
+    "mention_counts": [
+      2,
+      4
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:二哥 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0072",
+      "char_0073"
+    ],
+    "names": [
+      "桃枝仙",
+      "桃根仙"
+    ],
+    "mention_counts": [
+      3,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0072",
+      "char_0074"
+    ],
+    "names": [
+      "桃枝仙",
+      "桃花仙"
+    ],
+    "mention_counts": [
+      3,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0072",
+      "char_0075"
+    ],
+    "names": [
+      "桃枝仙",
+      "桃谷六仙"
+    ],
+    "mention_counts": [
+      3,
+      7
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0072",
+      "char_0098"
+    ],
+    "names": [
+      "桃枝仙",
+      "秃笔翁"
+    ],
+    "mention_counts": [
+      3,
+      4
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:三哥 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0073",
+      "char_0074"
+    ],
+    "names": [
+      "桃根仙",
+      "桃花仙"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:桃谷六仙之一 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0073",
+      "char_0075"
+    ],
+    "names": [
+      "桃根仙",
+      "桃谷六仙"
+    ],
+    "mention_counts": [
+      2,
+      7
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0073",
+      "char_0133"
+    ],
+    "names": [
+      "桃根仙",
+      "黄钟公"
+    ],
+    "mention_counts": [
+      2,
+      3
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "shared_aliases:大哥 | ambiguous_shared_alias"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0074",
+      "char_0075"
+    ],
+    "names": [
+      "桃花仙",
+      "桃谷六仙"
+    ],
+    "mention_counts": [
+      2,
+      7
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0106",
+      "char_0107"
+    ],
+    "names": [
+      "莫大",
+      "莫大先生"
+    ],
+    "mention_counts": [
+      1,
+      6
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "character",
+    "entity_ids": [
+      "char_0113",
+      "char_0114"
+    ],
+    "names": [
+      "解帮主",
+      "解风"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "name_in_other_aliases | ambiguous_alias_link"
+    ]
+  },
+  {
+    "type": "location",
+    "entity_ids": [
+      "loc_0277",
+      "loc_0245"
+    ],
+    "names": [
+      "梅庄",
+      "孤山梅庄"
+    ],
+    "mention_counts": [
+      4,
+      1
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "manual_review_pair"
+    ]
+  },
+  {
+    "type": "organization",
+    "entity_ids": [
+      "org_0338",
+      "org_0336"
+    ],
+    "names": [
+      "五毒教",
+      "五仙教"
+    ],
+    "mention_counts": [
+      3,
+      2
+    ],
+    "confidence": "manual",
+    "reasons": [
+      "manual_review_pair"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0135",
+      "item_0136"
+    ],
+    "names": [
+      "三尸脑神丹",
+      "三尸脑神丹解药"
+    ],
+    "mention_counts": [
+      4,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0142",
+      "item_0143"
+    ],
+    "names": [
+      "五岳令旗",
+      "五岳剑派令旗"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0142",
+      "item_0145"
+    ],
+    "names": [
+      "五岳令旗",
+      "五岳旗令"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0142",
+      "item_0147"
+    ],
+    "names": [
+      "五岳令旗",
+      "五色令旗"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0143",
+      "item_0144"
+    ],
+    "names": [
+      "五岳剑派令旗",
+      "五岳剑派盟旗"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0161",
+      "item_0162"
+    ],
+    "names": [
+      "广陵散琴曲",
+      "广陵散琴谱"
+    ],
+    "mention_counts": [
+      1,
+      2
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0163",
+      "item_0175"
+    ],
+    "names": [
+      "张旭率意帖",
+      "率意帖"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "item",
+    "entity_ids": [
+      "item_0184",
+      "item_0185"
+    ],
+    "names": [
+      "笑傲江湖之曲",
+      "笑傲江湖曲谱"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "location",
+    "entity_ids": [
+      "loc_0234",
+      "loc_0291"
+    ],
+    "names": [
+      "华山玉女峰",
+      "玉女峰"
+    ],
+    "mention_counts": [
+      1,
+      3
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "location",
+    "entity_ids": [
+      "loc_0239",
+      "loc_0296"
+    ],
+    "names": [
+      "向阳巷老宅",
+      "福州向阳巷老宅"
+    ],
+    "mention_counts": [
+      1,
+      2
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "location",
+    "entity_ids": [
+      "loc_0247",
+      "loc_0258"
+    ],
+    "names": [
+      "封禅台",
+      "嵩山封禅台"
+    ],
+    "mention_counts": [
+      3,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "location",
+    "entity_ids": [
+      "loc_0312",
+      "loc_0313"
+    ],
+    "names": [
+      "衡山城",
+      "衡山城刘府"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "location",
+    "entity_ids": [
+      "loc_0321",
+      "loc_0334"
+    ],
+    "names": [
+      "铸剑谷",
+      "龙泉铸剑谷"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0377",
+      "skill_0394"
+    ],
+    "names": [
+      "华山剑法",
+      "嵩山剑法"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0377",
+      "skill_0399"
+    ],
+    "names": [
+      "华山剑法",
+      "恒山剑法"
+    ],
+    "mention_counts": [
+      2,
+      2
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0382",
+      "skill_0383"
+    ],
+    "names": [
+      "大嵩阳手",
+      "大阴阳手"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0394",
+      "skill_0395"
+    ],
+    "names": [
+      "嵩山剑法",
+      "嵩山派剑法"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0394",
+      "skill_0399"
+    ],
+    "names": [
+      "嵩山剑法",
+      "恒山剑法"
+    ],
+    "mention_counts": [
+      1,
+      2
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0399",
+      "skill_0420"
+    ],
+    "names": [
+      "恒山剑法",
+      "石壁恒山剑法"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0415",
+      "skill_0416"
+    ],
+    "names": [
+      "玉女剑十九式",
+      "玉女十九剑"
+    ],
+    "mention_counts": [
+      2,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0418",
+      "skill_0419"
+    ],
+    "names": [
+      "百变千幻云雾十三式",
+      "百变千幻衡山云雾十三式"
+    ],
+    "mention_counts": [
+      1,
+      2
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0421",
+      "skill_0422"
+    ],
+    "names": [
+      "笑傲江湖之曲",
+      "笑傲江湖曲"
+    ],
+    "mention_counts": [
+      1,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0426",
+      "skill_0427"
+    ],
+    "names": [
+      "葵花宝典",
+      "葵花宝典武功"
+    ],
+    "mention_counts": [
+      1,
+      2
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  },
+  {
+    "type": "skill",
+    "entity_ids": [
+      "skill_0435",
+      "skill_0436"
+    ],
+    "names": [
+      "辟邪剑法",
+      "辟邪剑谱"
+    ],
+    "mention_counts": [
+      12,
+      1
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "name_similarity"
+    ]
+  }
+]

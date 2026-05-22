@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""
+GLM API 可复用调用封装
+
+支持：
+- 方案模型名 → API 模型名自动映射
+- 重试（指数退避）
+- JSON 输出解析（从 markdown code block 中提取）
+- 超时控制
+"""
+
+import json
+import time
+from typing import Optional
+
+from zhipuai import ZhipuAI
+
+from api_config import get_zhipuai_api_key
+from llm_json import parse_json_output
+
+# 方案文档中的模型名 → 智谱 API 实际模型名
+MODEL_MAP = {
+    'glm-4.5-air': 'glm-4.5-air',
+    'glm-4.6': 'glm-4.6',
+    'glm-4.6v': 'glm-4.6',
+    'glm-4.7': 'glm-4.7',
+    'glm-5.1': 'glm-5.1',
+    # 也接受 API 原名直接传入
+    'glm-4.5': 'glm-4.5',
+    'glm-5': 'glm-5',
+    'glm-5-turbo': 'glm-5-turbo',
+    'glm-4-air': 'glm-4-air',
+    'glm-4-airx': 'glm-4-airx',
+    'glm-4v': 'glm-4v',
+    'glm-4v-plus': 'glm-4v-plus',
+    'glm-4-plus': 'glm-4-plus',
+    'glm-4': 'glm-4',
+}
+
+DEFAULT_MODEL = 'glm-4-plus'
+DEFAULT_MAX_RETRIES = 3
+DEFAULT_RETRY_DELAY = 2  # 秒
+DEFAULT_TIMEOUT = 120  # 秒
+DEFAULT_LOG_ENABLED = True
+
+
+def _now() -> str:
+    return time.strftime('%Y-%m-%d %H:%M:%S')
+
+
+def _message_chars(messages: list[dict]) -> int:
+    total = 0
+    for message in messages:
+        content = message.get('content', '')
+        if isinstance(content, str):
+            total += len(content)
+        else:
+            total += len(json.dumps(content, ensure_ascii=False))
+    return total
+
+
+def _short_error(error: Exception, limit: int = 500) -> str:
+    text = str(error).replace('\n', ' ')
+    return text if len(text) <= limit else text[:limit] + '...'
+
+
+class GLMClient:
+    def __init__(
+        self,
+        api_key: Optional[str] = None,
+        model: str = DEFAULT_MODEL,
+        max_retries: int = DEFAULT_MAX_RETRIES,
+        retry_delay: float = DEFAULT_RETRY_DELAY,
+        timeout: float = DEFAULT_TIMEOUT,
+        log_enabled: bool = DEFAULT_LOG_ENABLED,
+    ):
+        key = (api_key or get_zhipuai_api_key()).strip()
+        if not key:
+            raise ValueError(
+                '未提供 API key，请传入 api_key 参数，或设置 ZHIPUAI_API_KEY 环境变量，'
+                '或在 config/api_keys.json 中配置 zhipuai_api_key'
+            )
+        self.client = ZhipuAI(api_key=key)
+        self.model = MODEL_MAP.get(model, model)
+        self.max_retries = max_retries
+        self.retry_delay = retry_delay
+        self.timeout = timeout
+        self.log_enabled = log_enabled
+
+    def _log(self, message: str) -> None:
+        if self.log_enabled:
+            print(f'[{_now()}] [GLM] {message}', flush=True)
+
+    def chat(
+        self,
+        messages: list[dict],
+        model: Optional[str] = None,
+        temperature: float = 0.1,
+        max_tokens: int = 4096,
+        response_format: Optional[dict] = None,
+    ) -> str:
+        """调用 GLM chat completion，返回助手回复文本。"""
+        model = MODEL_MAP.get(model, model) or self.model
+        last_err = None
+        message_count = len(messages)
+        input_chars = _message_chars(messages)
+        response_format_type = response_format.get('type') if response_format else 'text'
+        for attempt in range(self.max_retries):
+            started_at = time.monotonic()
+            try:
+                self._log(
+                    '请求开始 '
+                    f'model={model} '
+                    f'attempt={attempt + 1}/{self.max_retries} '
+                    f'messages={message_count} '
+                    f'input_chars={input_chars} '
+                    f'max_tokens={max_tokens} '
+                    f'temperature={temperature} '
+                    f'response_format={response_format_type} '
+                    f'timeout={self.timeout}s'
+                )
+                kwargs = dict(
+                    model=model,
+                    messages=messages,
+                    temperature=temperature,
+                    max_tokens=max_tokens,
+                    timeout=self.timeout,
+                )
+                if response_format:
+                    kwargs['response_format'] = response_format
+                resp = self.client.chat.completions.create(**kwargs)
+                content = resp.choices[0].message.content
+                elapsed = time.monotonic() - started_at
+                usage = getattr(resp, 'usage', None)
+                finish_reason = getattr(resp.choices[0], 'finish_reason', None)
+                usage_text = ''
+                if usage:
+                    usage_text = (
+                        f' prompt_tokens={getattr(usage, "prompt_tokens", "")}'
+                        f' completion_tokens={getattr(usage, "completion_tokens", "")}'
+                        f' total_tokens={getattr(usage, "total_tokens", "")}'
+                    )
+                self._log(
+                    '请求成功 '
+                    f'model={model} '
+                    f'attempt={attempt + 1}/{self.max_retries} '
+                    f'elapsed={elapsed:.2f}s '
+                    f'response_chars={len(content or "")} '
+                    f'finish_reason={finish_reason}'
+                    f'{usage_text}'
+                )
+                return content
+            except Exception as e:
+                last_err = e
+                elapsed = time.monotonic() - started_at
+                self._log(
+                    '请求失败 '
+                    f'model={model} '
+                    f'attempt={attempt + 1}/{self.max_retries} '
+                    f'elapsed={elapsed:.2f}s '
+                    f'error={type(e).__name__}: {_short_error(e)}'
+                )
+                if attempt < self.max_retries - 1:
+                    delay = self.retry_delay * (2 ** attempt)
+                    self._log(f'准备重试 delay={delay}s next_attempt={attempt + 2}/{self.max_retries}')
+                    time.sleep(delay)
+        raise RuntimeError(f'调用 GLM 失败（重试 {self.max_retries} 次）: {last_err}')
+
+    def chat_json(
+        self,
+        messages: list[dict],
+        model: Optional[str] = None,
+        temperature: float = 0.1,
+        max_tokens: int = 4096,
+    ) -> dict:
+        """调用 GLM 并解析 JSON 输出。自动从 markdown code block 中提取。"""
+        text = self.chat(
+            messages=messages,
+            model=model,
+            temperature=temperature,
+            max_tokens=max_tokens,
+        )
+        return parse_json_output(text)

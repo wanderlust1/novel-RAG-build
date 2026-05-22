@@ -1,0 +1,479 @@
+{
+  "input_dir": "data/sample_outputs",
+  "processed_chapters": 40,
+  "processed_files": [
+    "data/sample_outputs/ch_000001.json",
+    "data/sample_outputs/ch_000002.json",
+    "data/sample_outputs/ch_000003.json",
+    "data/sample_outputs/ch_000004.json",
+    "data/sample_outputs/ch_000005.json",
+    "data/sample_outputs/ch_000006.json",
+    "data/sample_outputs/ch_000007.json",
+    "data/sample_outputs/ch_000008.json",
+    "data/sample_outputs/ch_000009.json",
+    "data/sample_outputs/ch_000010.json",
+    "data/sample_outputs/ch_000011.json",
+    "data/sample_outputs/ch_000012.json",
+    "data/sample_outputs/ch_000013.json",
+    "data/sample_outputs/ch_000014.json",
+    "data/sample_outputs/ch_000015.json",
+    "data/sample_outputs/ch_000016.json",
+    "data/sample_outputs/ch_000017.json",
+    "data/sample_outputs/ch_000018.json",
+    "data/sample_outputs/ch_000019.json",
+    "data/sample_outputs/ch_000020.json",
+    "data/sample_outputs/ch_000021.json",
+    "data/sample_outputs/ch_000022.json",
+    "data/sample_outputs/ch_000023.json",
+    "data/sample_outputs/ch_000024.json",
+    "data/sample_outputs/ch_000025.json",
+    "data/sample_outputs/ch_000026.json",
+    "data/sample_outputs/ch_000027.json",
+    "data/sample_outputs/ch_000028.json",
+    "data/sample_outputs/ch_000029.json",
+    "data/sample_outputs/ch_000030.json",
+    "data/sample_outputs/ch_000031.json",
+    "data/sample_outputs/ch_000032.json",
+    "data/sample_outputs/ch_000033.json",
+    "data/sample_outputs/ch_000034.json",
+    "data/sample_outputs/ch_000035.json",
+    "data/sample_outputs/ch_000036.json",
+    "data/sample_outputs/ch_000037.json",
+    "data/sample_outputs/ch_000038.json",
+    "data/sample_outputs/ch_000039.json",
+    "data/sample_outputs/ch_000040.json"
+  ],
+  "ignored_fields": [
+    "realms"
+  ],
+  "source_fields": [
+    "characters",
+    "locations",
+    "organizations",
+    "items",
+    "skills"
+  ],
+  "total_entities": 1108,
+  "type_counts": {
+    "character": 467,
+    "location": 172,
+    "organization": 185,
+    "item": 126,
+    "skill": 158
+  },
+  "filtered_counts": {
+    "filtered_characters": 4
+  },
+  "top_names_by_type": {
+    "character": [
+      {
+        "name": "令狐冲",
+        "count": 38
+      },
+      {
+        "name": "岳不群",
+        "count": 26
+      },
+      {
+        "name": "岳灵珊",
+        "count": 21
+      },
+      {
+        "name": "林平之",
+        "count": 20
+      },
+      {
+        "name": "仪琳",
+        "count": 16
+      },
+      {
+        "name": "岳夫人",
+        "count": 12
+      },
+      {
+        "name": "向问天",
+        "count": 11
+      },
+      {
+        "name": "任盈盈",
+        "count": 11
+      },
+      {
+        "name": "劳德诺",
+        "count": 10
+      },
+      {
+        "name": "田伯光",
+        "count": 10
+      },
+      {
+        "name": "左冷禅",
+        "count": 10
+      },
+      {
+        "name": "任我行",
+        "count": 9
+      },
+      {
+        "name": "余沧海",
+        "count": 8
+      },
+      {
+        "name": "定逸师太",
+        "count": 7
+      },
+      {
+        "name": "风清扬",
+        "count": 7
+      },
+      {
+        "name": "桃谷六仙",
+        "count": 7
+      },
+      {
+        "name": "莫大先生",
+        "count": 6
+      },
+      {
+        "name": "陆大有",
+        "count": 6
+      },
+      {
+        "name": "方证大师",
+        "count": 6
+      },
+      {
+        "name": "仪和",
+        "count": 6
+      }
+    ],
+    "location": [
+      {
+        "name": "思过崖",
+        "count": 7
+      },
+      {
+        "name": "少林寺",
+        "count": 6
+      },
+      {
+        "name": "见性峰",
+        "count": 6
+      },
+      {
+        "name": "华山",
+        "count": 5
+      },
+      {
+        "name": "梅庄",
+        "count": 4
+      },
+      {
+        "name": "黑木崖",
+        "count": 4
+      },
+      {
+        "name": "恒山",
+        "count": 4
+      },
+      {
+        "name": "无色庵",
+        "count": 4
+      },
+      {
+        "name": "悬空寺",
+        "count": 4
+      },
+      {
+        "name": "玉女峰",
+        "count": 3
+      },
+      {
+        "name": "正气堂",
+        "count": 3
+      },
+      {
+        "name": "五霸冈",
+        "count": 3
+      },
+      {
+        "name": "通元谷",
+        "count": 3
+      },
+      {
+        "name": "封禅台",
+        "count": 3
+      },
+      {
+        "name": "福威镖局",
+        "count": 2
+      },
+      {
+        "name": "回雁楼",
+        "count": 2
+      },
+      {
+        "name": "山洞",
+        "count": 2
+      },
+      {
+        "name": "福州向阳巷老宅",
+        "count": 2
+      },
+      {
+        "name": "后洞",
+        "count": 2
+      },
+      {
+        "name": "药王庙",
+        "count": 2
+      }
+    ],
+    "organization": [
+      {
+        "name": "华山派",
+        "count": 35
+      },
+      {
+        "name": "恒山派",
+        "count": 22
+      },
+      {
+        "name": "嵩山派",
+        "count": 21
+      },
+      {
+        "name": "日月神教",
+        "count": 14
+      },
+      {
+        "name": "衡山派",
+        "count": 12
+      },
+      {
+        "name": "少林派",
+        "count": 12
+      },
+      {
+        "name": "青城派",
+        "count": 11
+      },
+      {
+        "name": "泰山派",
+        "count": 11
+      },
+      {
+        "name": "武当派",
+        "count": 7
+      },
+      {
+        "name": "魔教",
+        "count": 6
+      },
+      {
+        "name": "福威镖局",
+        "count": 5
+      },
+      {
+        "name": "五毒教",
+        "count": 3
+      },
+      {
+        "name": "五岳剑派",
+        "count": 2
+      },
+      {
+        "name": "五仙教",
+        "count": 2
+      },
+      {
+        "name": "天河帮",
+        "count": 2
+      },
+      {
+        "name": "丐帮",
+        "count": 2
+      },
+      {
+        "name": "五岳派",
+        "count": 2
+      },
+      {
+        "name": "日月教",
+        "count": 2
+      },
+      {
+        "name": "洛阳金刀门",
+        "count": 1
+      },
+      {
+        "name": "气宗",
+        "count": 1
+      }
+    ],
+    "item": [
+      {
+        "name": "辟邪剑谱",
+        "count": 11
+      },
+      {
+        "name": "天香断续胶",
+        "count": 6
+      },
+      {
+        "name": "白云熊胆丸",
+        "count": 4
+      },
+      {
+        "name": "瑶琴",
+        "count": 4
+      },
+      {
+        "name": "三尸脑神丹",
+        "count": 4
+      },
+      {
+        "name": "紫霞秘笈",
+        "count": 3
+      },
+      {
+        "name": "续命八丸",
+        "count": 3
+      },
+      {
+        "name": "黑木令",
+        "count": 3
+      },
+      {
+        "name": "胡琴",
+        "count": 2
+      },
+      {
+        "name": "铁链",
+        "count": 2
+      },
+      {
+        "name": "五岳令旗",
+        "count": 2
+      },
+      {
+        "name": "玉箫",
+        "count": 2
+      },
+      {
+        "name": "袈裟",
+        "count": 2
+      },
+      {
+        "name": "长剑",
+        "count": 2
+      },
+      {
+        "name": "葵花宝典",
+        "count": 2
+      },
+      {
+        "name": "匕首",
+        "count": 1
+      },
+      {
+        "name": "绿色帕子",
+        "count": 1
+      },
+      {
+        "name": "金刀",
+        "count": 1
+      },
+      {
+        "name": "林震南长剑",
+        "count": 1
+      },
+      {
+        "name": "羊脂玉马",
+        "count": 1
+      }
+    ],
+    "skill": [
+      {
+        "name": "独孤九剑",
+        "count": 20
+      },
+      {
+        "name": "吸星大法",
+        "count": 13
+      },
+      {
+        "name": "辟邪剑法",
+        "count": 12
+      },
+      {
+        "name": "紫霞神功",
+        "count": 12
+      },
+      {
+        "name": "冲灵剑法",
+        "count": 4
+      },
+      {
+        "name": "无双无对，宁氏一剑",
+        "count": 4
+      },
+      {
+        "name": "易筋经",
+        "count": 4
+      },
+      {
+        "name": "有凤来仪",
+        "count": 3
+      },
+      {
+        "name": "清心普善咒",
+        "count": 3
+      },
+      {
+        "name": "快刀",
+        "count": 2
+      },
+      {
+        "name": "紫霞功",
+        "count": 2
+      },
+      {
+        "name": "百变千幻衡山云雾十三式",
+        "count": 2
+      },
+      {
+        "name": "大嵩阳手",
+        "count": 2
+      },
+      {
+        "name": "玉女剑十九式",
+        "count": 2
+      },
+      {
+        "name": "苍松迎客",
+        "count": 2
+      },
+      {
+        "name": "松风剑法",
+        "count": 2
+      },
+      {
+        "name": "华山剑法",
+        "count": 2
+      },
+      {
+        "name": "太极剑法",
+        "count": 2
+      },
+      {
+        "name": "寒冰真气",
+        "count": 2
+      },
+      {
+        "name": "恒山剑法",
+        "count": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "chapter_id": "ch_000031",
+    "chapter_no": 31,
+    "title": "三十一 绣花",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000031.json",
+    "raw_output": "sample_outputs/ch_000031.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000032",
+    "chapter_no": 32,
+    "title": "三十二 并派",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000032.json",
+    "raw_output": "sample_outputs/ch_000032.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000033",
+    "chapter_no": 33,
+    "title": "三十三 比剑",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000033.json",
+    "raw_output": "sample_outputs/ch_000033.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000034",
+    "chapter_no": 34,
+    "title": "三十四 夺帅",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000034.json",
+    "raw_output": "sample_outputs/ch_000034.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000035",
+    "chapter_no": 35,
+    "title": "三十五 复仇",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000035.json",
+    "raw_output": "sample_outputs/ch_000035.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000036",
+    "chapter_no": 36,
+    "title": "三十六 伤逝",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000036.json",
+    "raw_output": "sample_outputs/ch_000036.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000037",
+    "chapter_no": 37,
+    "title": "三十七 迫娶",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000037.json",
+    "raw_output": "sample_outputs/ch_000037.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000038",
+    "chapter_no": 38,
+    "title": "三十八 聚歼",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000038.json",
+    "raw_output": "sample_outputs/ch_000038.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000039",
+    "chapter_no": 39,
+    "title": "三十九 拒盟",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000039.json",
+    "raw_output": "sample_outputs/ch_000039.raw.txt",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "chapter_id": "ch_000040",
+    "chapter_no": 40,
+    "title": "四十 曲谐",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "output": "sample_outputs/ch_000040.json",
+    "raw_output": "sample_outputs/ch_000040.raw.txt",
+    "valid": true,
+    "errors": []
+  }
+]

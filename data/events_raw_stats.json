@@ -1,0 +1,34 @@
+{
+  "total_events": 305,
+  "chapters_processed": 40,
+  "event_type_distribution": {
+    "冲突": 53,
+    "对话": 52,
+    "战斗": 48,
+    "其他": 47,
+    "揭密": 26,
+    "相遇": 21,
+    "死亡": 18,
+    "身份变化": 12,
+    "调查": 7,
+    "受伤": 7,
+    "离别": 5,
+    "关系变化": 3,
+    "获得物品": 1,
+    "逃离": 1,
+    "治疗": 1,
+    "中毒": 1,
+    "救援": 1,
+    "失去物品": 1
+  },
+  "participants": {
+    "resolved": 786,
+    "unresolved": 84,
+    "resolve_rate": "90.3%"
+  },
+  "locations": {
+    "resolved": 207,
+    "unresolved": 90,
+    "resolve_rate": "69.7%"
+  }
+}

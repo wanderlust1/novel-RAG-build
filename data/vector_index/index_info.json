@@ -1,0 +1,13 @@
+{
+  "embedding_model": "embedding-3",
+  "embedding_dim": 2048,
+  "total_docs": 5100,
+  "doc_type_counts": {
+    "chunk": 4298,
+    "entity": 415,
+    "event": 304,
+    "chapter_summary": 40,
+    "character_arc": 30,
+    "range_summary": 13
+  }
+}

@@ -1,0 +1,888 @@
+[
+  {
+    "event_a_id": "event_ch_000022_0155",
+    "event_b_id": "event_ch_000030_0220",
+    "title_similarity": 1.0,
+    "shared_participants": [
+      "令狐冲",
+      "任我行",
+      "向问天"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 30,
+    "title_a": "任我行现身",
+    "title_b": "任我行现身"
+  },
+  {
+    "event_a_id": "event_ch_000022_0158",
+    "event_b_id": "event_ch_000031_0230",
+    "title_similarity": 1.0,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 31,
+    "title_a": "令狐冲拒绝入教",
+    "title_b": "令狐冲拒绝入教"
+  },
+  {
+    "event_a_id": "event_ch_000028_0206",
+    "event_b_id": "event_ch_000039_0294",
+    "title_similarity": 0.89,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 28,
+    "chapter_b": 39,
+    "title_a": "令狐冲拒绝入日月神教",
+    "title_b": "令狐冲拒入日月教"
+  },
+  {
+    "event_a_id": "event_ch_000022_0159",
+    "event_b_id": "event_ch_000023_0162",
+    "title_similarity": 0.88,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 23,
+    "title_a": "令狐冲假扮军官",
+    "title_b": "令狐冲假扮军官戏敌"
+  },
+  {
+    "event_a_id": "event_ch_000022_0158",
+    "event_b_id": "event_ch_000028_0206",
+    "title_similarity": 0.82,
+    "shared_participants": [
+      "令狐冲",
+      "任我行",
+      "向问天"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 28,
+    "title_a": "令狐冲拒绝入教",
+    "title_b": "令狐冲拒绝入日月神教"
+  },
+  {
+    "event_a_id": "event_ch_000028_0206",
+    "event_b_id": "event_ch_000031_0230",
+    "title_similarity": 0.82,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 28,
+    "chapter_b": 31,
+    "title_a": "令狐冲拒绝入日月神教",
+    "title_b": "令狐冲拒绝入教"
+  },
+  {
+    "event_a_id": "event_ch_000008_0059",
+    "event_b_id": "event_ch_000040_0300",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 8,
+    "chapter_b": 40,
+    "title_a": "令狐冲大病",
+    "title_b": "令狐冲病发"
+  },
+  {
+    "event_a_id": "event_ch_000013_0092",
+    "event_b_id": "event_ch_000015_0110",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 13,
+    "chapter_b": 15,
+    "title_a": "岳不群疑令狐冲",
+    "title_b": "岳不群救醒令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000013_0092",
+    "event_b_id": "event_ch_000024_0173",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 13,
+    "chapter_b": 24,
+    "title_a": "岳不群疑令狐冲",
+    "title_b": "岳不群斥责令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000013_0092",
+    "event_b_id": "event_ch_000027_0198",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 13,
+    "chapter_b": 27,
+    "title_a": "岳不群疑令狐冲",
+    "title_b": "岳不群强战令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000022_0158",
+    "event_b_id": "event_ch_000039_0294",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 39,
+    "title_a": "令狐冲拒绝入教",
+    "title_b": "令狐冲拒入日月教"
+  },
+  {
+    "event_a_id": "event_ch_000030_0221",
+    "event_b_id": "event_ch_000031_0225",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "童百熊"
+    ],
+    "chapter_a": 30,
+    "chapter_b": 31,
+    "title_a": "童百熊被擒",
+    "title_b": "童百熊被杀"
+  },
+  {
+    "event_a_id": "event_ch_000031_0230",
+    "event_b_id": "event_ch_000039_0294",
+    "title_similarity": 0.8,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 31,
+    "chapter_b": 39,
+    "title_a": "令狐冲拒绝入教",
+    "title_b": "令狐冲拒入日月教"
+  },
+  {
+    "event_a_id": "event_ch_000010_0074",
+    "event_b_id": "event_ch_000029_0208",
+    "title_similarity": 0.78,
+    "shared_participants": [
+      "令狐冲",
+      "桃谷六仙"
+    ],
+    "chapter_a": 10,
+    "chapter_b": 29,
+    "title_a": "桃谷六仙拦截令狐冲",
+    "title_b": "桃谷六仙寻得令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000004_0023",
+    "event_b_id": "event_ch_000010_0068",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲",
+      "田伯光"
+    ],
+    "chapter_a": 4,
+    "chapter_b": 10,
+    "title_a": "令狐冲智胜田伯光",
+    "title_b": "令狐冲初败田伯光"
+  },
+  {
+    "event_a_id": "event_ch_000004_0023",
+    "event_b_id": "event_ch_000010_0070",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲",
+      "田伯光"
+    ],
+    "chapter_a": 4,
+    "chapter_b": 10,
+    "title_a": "令狐冲智胜田伯光",
+    "title_b": "令狐冲再败田伯光"
+  },
+  {
+    "event_a_id": "event_ch_000015_0110",
+    "event_b_id": "event_ch_000024_0173",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 24,
+    "title_a": "岳不群救醒令狐冲",
+    "title_b": "岳不群斥责令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000015_0110",
+    "event_b_id": "event_ch_000027_0198",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 27,
+    "title_a": "岳不群救醒令狐冲",
+    "title_b": "岳不群强战令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000024_0173",
+    "event_b_id": "event_ch_000027_0198",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 24,
+    "chapter_b": 27,
+    "title_a": "岳不群斥责令狐冲",
+    "title_b": "岳不群强战令狐冲"
+  },
+  {
+    "event_a_id": "event_ch_000027_0199",
+    "event_b_id": "event_ch_000036_0267",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 27,
+    "chapter_b": 36,
+    "title_a": "令狐冲误伤岳不群",
+    "title_b": "令狐冲大战岳不群"
+  },
+  {
+    "event_a_id": "event_ch_000031_0231",
+    "event_b_id": "event_ch_000035_0261",
+    "title_similarity": 0.75,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 31,
+    "chapter_b": 35,
+    "title_a": "令狐冲与盈盈告别",
+    "title_b": "令狐冲与盈盈夜谈"
+  },
+  {
+    "event_a_id": "event_ch_000029_0210",
+    "event_b_id": "event_ch_000037_0275",
+    "title_similarity": 0.73,
+    "shared_participants": [
+      "不戒和尚",
+      "田伯光"
+    ],
+    "chapter_a": 29,
+    "chapter_b": 37,
+    "title_a": "不戒和尚与田伯光投入恒山",
+    "title_b": "不戒和尚与田伯光被吊"
+  },
+  {
+    "event_a_id": "event_ch_000004_0023",
+    "event_b_id": "event_ch_000012_0086",
+    "title_similarity": 0.71,
+    "shared_participants": [
+      "令狐冲",
+      "田伯光"
+    ],
+    "chapter_a": 4,
+    "chapter_b": 12,
+    "title_a": "令狐冲智胜田伯光",
+    "title_b": "令狐冲与田伯光结交"
+  },
+  {
+    "event_a_id": "event_ch_000010_0068",
+    "event_b_id": "event_ch_000012_0086",
+    "title_similarity": 0.71,
+    "shared_participants": [
+      "令狐冲",
+      "田伯光"
+    ],
+    "chapter_a": 10,
+    "chapter_b": 12,
+    "title_a": "令狐冲初败田伯光",
+    "title_b": "令狐冲与田伯光结交"
+  },
+  {
+    "event_a_id": "event_ch_000010_0070",
+    "event_b_id": "event_ch_000012_0086",
+    "title_similarity": 0.71,
+    "shared_participants": [
+      "令狐冲",
+      "田伯光"
+    ],
+    "chapter_a": 10,
+    "chapter_b": 12,
+    "title_a": "令狐冲再败田伯光",
+    "title_b": "令狐冲与田伯光结交"
+  },
+  {
+    "event_a_id": "event_ch_000013_0092",
+    "event_b_id": "event_ch_000034_0254",
+    "title_similarity": 0.71,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 13,
+    "chapter_b": 34,
+    "title_a": "岳不群疑令狐冲",
+    "title_b": "岳不群邀令狐冲回华山"
+  },
+  {
+    "event_a_id": "event_ch_000019_0141",
+    "event_b_id": "event_ch_000021_0150",
+    "title_similarity": 0.71,
+    "shared_participants": [
+      "令狐冲",
+      "黑白子"
+    ],
+    "chapter_a": 19,
+    "chapter_b": 21,
+    "title_a": "令狐冲胜黑白子",
+    "title_b": "令狐冲吸走黑白子内力"
+  },
+  {
+    "event_a_id": "event_ch_000017_0126",
+    "event_b_id": "event_ch_000028_0200",
+    "title_similarity": 0.7,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 17,
+    "chapter_b": 28,
+    "title_a": "令狐冲与盈盈山涧养伤",
+    "title_b": "令狐冲与盈盈山洞定情"
+  },
+  {
+    "event_a_id": "event_ch_000013_0092",
+    "event_b_id": "event_ch_000039_0289",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 13,
+    "chapter_b": 39,
+    "title_a": "岳不群疑令狐冲",
+    "title_b": "岳不群渔网擒令狐冲夫妇"
+  },
+  {
+    "event_a_id": "event_ch_000015_0110",
+    "event_b_id": "event_ch_000034_0254",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 34,
+    "title_a": "岳不群救醒令狐冲",
+    "title_b": "岳不群邀令狐冲回华山"
+  },
+  {
+    "event_a_id": "event_ch_000017_0126",
+    "event_b_id": "event_ch_000031_0231",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "盈盈"
+    ],
+    "chapter_a": 17,
+    "chapter_b": 31,
+    "title_a": "令狐冲与盈盈山涧养伤",
+    "title_b": "令狐冲与盈盈告别"
+  },
+  {
+    "event_a_id": "event_ch_000017_0126",
+    "event_b_id": "event_ch_000035_0261",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 17,
+    "chapter_b": 35,
+    "title_a": "令狐冲与盈盈山涧养伤",
+    "title_b": "令狐冲与盈盈夜谈"
+  },
+  {
+    "event_a_id": "event_ch_000021_0150",
+    "event_b_id": "event_ch_000038_0283",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 21,
+    "chapter_b": 38,
+    "title_a": "令狐冲吸走黑白子内力",
+    "title_b": "令狐冲吸内力解穴"
+  },
+  {
+    "event_a_id": "event_ch_000022_0155",
+    "event_b_id": "event_ch_000027_0192",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "任我行",
+      "向问天"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 27,
+    "title_a": "任我行现身",
+    "title_b": "任我行三人现身杀八僧"
+  },
+  {
+    "event_a_id": "event_ch_000024_0173",
+    "event_b_id": "event_ch_000034_0254",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 24,
+    "chapter_b": 34,
+    "title_a": "岳不群斥责令狐冲",
+    "title_b": "岳不群邀令狐冲回华山"
+  },
+  {
+    "event_a_id": "event_ch_000027_0192",
+    "event_b_id": "event_ch_000030_0220",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "任我行",
+      "向问天",
+      "盈盈"
+    ],
+    "chapter_a": 27,
+    "chapter_b": 30,
+    "title_a": "任我行三人现身杀八僧",
+    "title_b": "任我行现身"
+  },
+  {
+    "event_a_id": "event_ch_000027_0198",
+    "event_b_id": "event_ch_000034_0254",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 27,
+    "chapter_b": 34,
+    "title_a": "岳不群强战令狐冲",
+    "title_b": "岳不群邀令狐冲回华山"
+  },
+  {
+    "event_a_id": "event_ch_000028_0200",
+    "event_b_id": "event_ch_000031_0231",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 28,
+    "chapter_b": 31,
+    "title_a": "令狐冲与盈盈山洞定情",
+    "title_b": "令狐冲与盈盈告别"
+  },
+  {
+    "event_a_id": "event_ch_000028_0200",
+    "event_b_id": "event_ch_000035_0261",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "任盈盈"
+    ],
+    "chapter_a": 28,
+    "chapter_b": 35,
+    "title_a": "令狐冲与盈盈山洞定情",
+    "title_b": "令狐冲与盈盈夜谈"
+  },
+  {
+    "event_a_id": "event_ch_000031_0231",
+    "event_b_id": "event_ch_000039_0295",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 31,
+    "chapter_b": 39,
+    "title_a": "令狐冲与盈盈告别",
+    "title_b": "令狐冲与群豪饮酒告别"
+  },
+  {
+    "event_a_id": "event_ch_000031_0231",
+    "event_b_id": "event_ch_000040_0303",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲",
+      "盈盈"
+    ],
+    "chapter_a": 31,
+    "chapter_b": 40,
+    "title_a": "令狐冲与盈盈告别",
+    "title_b": "令狐冲盈盈成婚"
+  },
+  {
+    "event_a_id": "event_ch_000035_0261",
+    "event_b_id": "event_ch_000040_0303",
+    "title_similarity": 0.67,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 35,
+    "chapter_b": 40,
+    "title_a": "令狐冲与盈盈夜谈",
+    "title_b": "令狐冲盈盈成婚"
+  },
+  {
+    "event_a_id": "event_ch_000015_0105",
+    "event_b_id": "event_ch_000024_0170",
+    "title_similarity": 0.64,
+    "shared_participants": [
+      "岳灵珊",
+      "林平之"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 24,
+    "title_a": "岳灵珊林平之私会谈论辟邪剑谱",
+    "title_b": "岳灵珊夜访林平之寻剑谱"
+  },
+  {
+    "event_a_id": "event_ch_000008_0058",
+    "event_b_id": "event_ch_000024_0176",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲",
+      "岳灵珊"
+    ],
+    "chapter_a": 8,
+    "chapter_b": 24,
+    "title_a": "岳灵珊与令狐冲决裂",
+    "title_b": "岳灵珊指责令狐冲杀人"
+  },
+  {
+    "event_a_id": "event_ch_000011_0082",
+    "event_b_id": "event_ch_000034_0254",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 11,
+    "chapter_b": 34,
+    "title_a": "令狐冲骗六仙回华山",
+    "title_b": "岳不群邀令狐冲回华山"
+  },
+  {
+    "event_a_id": "event_ch_000015_0111",
+    "event_b_id": "event_ch_000028_0203",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "岳灵珊",
+      "林平之"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 28,
+    "title_a": "岳灵珊林平之被送回",
+    "title_b": "岳灵珊林平之雪人刻字"
+  },
+  {
+    "event_a_id": "event_ch_000015_0111",
+    "event_b_id": "event_ch_000028_0204",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "岳灵珊",
+      "林平之"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 28,
+    "title_a": "岳灵珊林平之被送回",
+    "title_b": "魔教围攻岳灵珊林平之"
+  },
+  {
+    "event_a_id": "event_ch_000015_0110",
+    "event_b_id": "event_ch_000039_0289",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 39,
+    "title_a": "岳不群救醒令狐冲",
+    "title_b": "岳不群渔网擒令狐冲夫妇"
+  },
+  {
+    "event_a_id": "event_ch_000020_0147",
+    "event_b_id": "event_ch_000033_0246",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 20,
+    "chapter_b": 33,
+    "title_a": "令狐冲与任姓前辈比剑",
+    "title_b": "令狐冲与岳灵珊比剑"
+  },
+  {
+    "event_a_id": "event_ch_000024_0173",
+    "event_b_id": "event_ch_000039_0289",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 24,
+    "chapter_b": 39,
+    "title_a": "岳不群斥责令狐冲",
+    "title_b": "岳不群渔网擒令狐冲夫妇"
+  },
+  {
+    "event_a_id": "event_ch_000026_0186",
+    "event_b_id": "event_ch_000033_0246",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 26,
+    "chapter_b": 33,
+    "title_a": "令狐冲与武当高手比剑",
+    "title_b": "令狐冲与岳灵珊比剑"
+  },
+  {
+    "event_a_id": "event_ch_000027_0199",
+    "event_b_id": "event_ch_000037_0276",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 27,
+    "chapter_b": 37,
+    "title_a": "令狐冲误伤岳不群",
+    "title_b": "令狐冲推断岳不群为凶手"
+  },
+  {
+    "event_a_id": "event_ch_000027_0198",
+    "event_b_id": "event_ch_000039_0289",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲",
+      "岳不群"
+    ],
+    "chapter_a": 27,
+    "chapter_b": 39,
+    "title_a": "岳不群强战令狐冲",
+    "title_b": "岳不群渔网擒令狐冲夫妇"
+  },
+  {
+    "event_a_id": "event_ch_000036_0267",
+    "event_b_id": "event_ch_000037_0276",
+    "title_similarity": 0.63,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 36,
+    "chapter_b": 37,
+    "title_a": "令狐冲大战岳不群",
+    "title_b": "令狐冲推断岳不群为凶手"
+  },
+  {
+    "event_a_id": "event_ch_000004_0024",
+    "event_b_id": "event_ch_000038_0284",
+    "title_similarity": 0.62,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 4,
+    "chapter_b": 38,
+    "title_a": "令狐冲反杀罗人杰",
+    "title_b": "令狐冲杀游迅等人"
+  },
+  {
+    "event_a_id": "event_ch_000004_0024",
+    "event_b_id": "event_ch_000038_0288",
+    "title_similarity": 0.62,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 4,
+    "chapter_b": 38,
+    "title_a": "令狐冲反杀罗人杰",
+    "title_b": "令狐冲借磷光反杀"
+  },
+  {
+    "event_a_id": "event_ch_000008_0059",
+    "event_b_id": "event_ch_000036_0267",
+    "title_similarity": 0.62,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 8,
+    "chapter_b": 36,
+    "title_a": "令狐冲大病",
+    "title_b": "令狐冲大战岳不群"
+  },
+  {
+    "event_a_id": "event_ch_000001_0006",
+    "event_b_id": "event_ch_000007_0047",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "林震南"
+    ],
+    "chapter_a": 1,
+    "chapter_b": 7,
+    "title_a": "林震南验尸",
+    "title_b": "林震南托孤"
+  },
+  {
+    "event_a_id": "event_ch_000005_0032",
+    "event_b_id": "event_ch_000007_0048",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "林平之"
+    ],
+    "chapter_a": 5,
+    "chapter_b": 7,
+    "title_a": "争夺林平之",
+    "title_b": "林平之拜师"
+  },
+  {
+    "event_a_id": "event_ch_000007_0050",
+    "event_b_id": "event_ch_000008_0059",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 7,
+    "chapter_b": 8,
+    "title_a": "令狐冲受罚",
+    "title_b": "令狐冲大病"
+  },
+  {
+    "event_a_id": "event_ch_000007_0050",
+    "event_b_id": "event_ch_000013_0095",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 7,
+    "chapter_b": 13,
+    "title_a": "令狐冲受罚",
+    "title_b": "令狐冲学琴"
+  },
+  {
+    "event_a_id": "event_ch_000007_0050",
+    "event_b_id": "event_ch_000040_0300",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 7,
+    "chapter_b": 40,
+    "title_a": "令狐冲受罚",
+    "title_b": "令狐冲病发"
+  },
+  {
+    "event_a_id": "event_ch_000008_0059",
+    "event_b_id": "event_ch_000013_0095",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 8,
+    "chapter_b": 13,
+    "title_a": "令狐冲大病",
+    "title_b": "令狐冲学琴"
+  },
+  {
+    "event_a_id": "event_ch_000013_0095",
+    "event_b_id": "event_ch_000040_0300",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 13,
+    "chapter_b": 40,
+    "title_a": "令狐冲学琴",
+    "title_b": "令狐冲病发"
+  },
+  {
+    "event_a_id": "event_ch_000015_0111",
+    "event_b_id": "event_ch_000024_0170",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "岳灵珊",
+      "林平之"
+    ],
+    "chapter_a": 15,
+    "chapter_b": 24,
+    "title_a": "岳灵珊林平之被送回",
+    "title_b": "岳灵珊夜访林平之寻剑谱"
+  },
+  {
+    "event_a_id": "event_ch_000016_0116",
+    "event_b_id": "event_ch_000035_0255",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "余沧海",
+      "林平之"
+    ],
+    "chapter_a": 16,
+    "chapter_b": 35,
+    "title_a": "林平之为余沧海解围",
+    "title_b": "林平之封禅台约战余沧海"
+  },
+  {
+    "event_a_id": "event_ch_000020_0147",
+    "event_b_id": "event_ch_000026_0186",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲"
+    ],
+    "chapter_a": 20,
+    "chapter_b": 26,
+    "title_a": "令狐冲与任姓前辈比剑",
+    "title_b": "令狐冲与武当高手比剑"
+  },
+  {
+    "event_a_id": "event_ch_000022_0155",
+    "event_b_id": "event_ch_000040_0301",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 22,
+    "chapter_b": 40,
+    "title_a": "任我行现身",
+    "title_b": "任我行上峰"
+  },
+  {
+    "event_a_id": "event_ch_000030_0220",
+    "event_b_id": "event_ch_000040_0301",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "令狐冲",
+      "任我行"
+    ],
+    "chapter_a": 30,
+    "chapter_b": 40,
+    "title_a": "任我行现身",
+    "title_b": "任我行上峰"
+  },
+  {
+    "event_a_id": "event_ch_000032_0240",
+    "event_b_id": "event_ch_000033_0241",
+    "title_similarity": 0.6,
+    "shared_participants": [
+      "桃谷六仙"
+    ],
+    "chapter_a": 32,
+    "chapter_b": 33,
+    "title_a": "桃谷六仙搅局掌门人选",
+    "title_b": "桃谷六仙搅局推举方证"
+  }
+]

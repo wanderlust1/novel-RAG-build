@@ -1,0 +1,409 @@
+{
+  "chapter_id": "ch_000009",
+  "chapter_no": 9,
+  "title": "九 邀客",
+  "summary": "岳不群夫妇探视思过崖，发现令狐冲内功退步，考校剑法时令狐冲因受石壁破解法影响出招荒腔走板，甚至用剑鞘夺了岳夫人长剑。岳不群震怒，借机讲述华山气宗与剑宗的历史恩怨，告诫令狐冲不可误入剑宗歧途，暂缓传授紫霞功。田伯光用调虎离山计引开岳不群夫妇，携美酒上崖邀令狐冲下山见仪琳。令狐冲坚决拒绝，两人比武。令狐冲屡战屡败，多次退入后洞偷学石壁上的五岳剑法及破解招式，虽能多撑几招但仍挡不住三十招。田伯光透露自己被逼无奈，若请不动令狐冲将毒发惨死。令狐冲谎称洞内有前辈高人指点，田伯光不信，此时洞内传出一个冷冷的声音。",
+  "one_sentence": "岳不群告诫令狐冲勿入剑宗歧途，田伯光上崖强邀令狐冲下山见仪琳，令狐冲借后洞石壁招式苦撑，风清扬在洞内发声。",
+  "characters": [
+    {
+      "name": "令狐冲",
+      "aliases": ["大师哥", "冲儿"],
+      "role_in_chapter": "被考校剑法，与田伯光缠斗",
+      "description": "内功退步，受石壁图形影响出招怪异，屡次进洞学招对抗田伯光",
+      "first_appearance_in_chapter": true,
+      "evidence": ["冲儿，你在思过崖上这几个月，到底在干什么？怎地内功非但没长进，反而后退了？"]
+    },
+    {
+      "name": "岳不群",
+      "aliases": ["师父"],
+      "role_in_chapter": "考校令狐冲，讲述气剑之争",
+      "description": "华山掌门，强调气宗正宗，震怒于令狐冲走上邪路",
+      "first_appearance_in_chapter": true,
+      "evidence": ["你可知自己已经走上了邪路，眼见使会难以自拔么？"]
+    },
+    {
+      "name": "岳夫人",
+      "aliases": ["师娘", "宁中则"],
+      "role_in_chapter": "传剑考校，关爱令狐冲",
+      "description": "创“无双无对，宁氏一剑”，对令狐冲如亲儿",
+      "first_appearance_in_chapter": true,
+      "evidence": ["这是关外野山人参熬的参汤，于身子大有补益，快喝了吧。"]
+    },
+    {
+      "name": "田伯光",
+      "aliases": ["万里独行"],
+      "role_in_chapter": "上崖邀客，与令狐冲比武",
+      "description": "中剧毒死穴，强邀令狐冲下山见仪琳，刀法极快",
+      "first_appearance_in_chapter": true,
+      "evidence": ["田伯光给人在这里点了死穴，又下了剧毒，被迫来邀你去见那小师父。"]
+    },
+    {
+      "name": "岳灵珊",
+      "aliases": ["珊儿", "小师妹"],
+      "role_in_chapter": "送饭旁观",
+      "description": "与令狐冲共创冲灵剑法",
+      "first_appearance_in_chapter": true,
+      "evidence": ["你和冲儿不是创了一套冲灵剑法么？"]
+    },
+    {
+      "name": "陆大有",
+      "aliases": ["六师弟", "六猴儿"],
+      "role_in_chapter": "送饭旁观",
+      "description": "华山派弟子，替令狐冲掩饰",
+      "first_appearance_in_chapter": true,
+      "evidence": ["陆大有道：大师哥用功得很，我每日送饭上来……"]
+    },
+    {
+      "name": "施戴子",
+      "aliases": [],
+      "role_in_chapter": "旁观",
+      "description": "华山派弟子",
+      "first_appearance_in_chapter": true,
+      "evidence": ["施戴子、陆大有、岳灵珊三人齐声应道：是。"]
+    },
+    {
+      "name": "仪琳",
+      "aliases": ["仪琳小师父", "仪琳师妹"],
+      "role_in_chapter": "被提及",
+      "description": "恒山派弟子，苦恋令狐冲",
+      "first_appearance_in_chapter": false,
+      "evidence": ["仪琳小师父日思夜想，便是牵挂着令狐兄"]
+    },
+    {
+      "name": "风清扬",
+      "aliases": ["风老前辈", "风太师叔"],
+      "role_in_chapter": "洞内发声",
+      "description": "华山派前辈，在洞内冷冷出声",
+      "first_appearance_in_chapter": true,
+      "evidence": ["倘若我当真指点几招，难道还收拾不下你这小子？"]
+    },
+    {
+      "name": "平一指",
+      "aliases": ["杀人名医"],
+      "role_in_chapter": "被提及",
+      "description": "天下唯一可能解田伯光之毒的人",
+      "first_appearance_in_chapter": false,
+      "evidence": ["要解此死穴奇毒，除了下手之人，天下只怕唯有‘杀人名医’平一指一人"]
+    }
+  ],
+  "locations": [
+    {
+      "name": "思过崖",
+      "type": "山峰",
+      "description": "令狐冲面壁及与田伯光交手之地",
+      "evidence": ["令狐冲又在崖上凝目眺望"]
+    },
+    {
+      "name": "后洞",
+      "type": "洞穴",
+      "description": "刻有五岳剑法及破解之法的石洞",
+      "evidence": ["钻入后洞，径到刻着衡山派剑法的石壁前去观看"]
+    },
+    {
+      "name": "玉女峰",
+      "type": "山峰",
+      "description": "当年华山派气剑两宗大比剑之地",
+      "evidence": ["虽然在玉女峰上大比剑时一败涂地"]
+    }
+  ],
+  "organizations": [
+    {
+      "name": "华山派",
+      "type": "门派",
+      "description": "分气宗剑宗，现由气宗掌权",
+      "members_mentioned": ["岳不群", "岳夫人", "令狐冲", "岳灵珊", "陆大有", "施戴子", "风清扬"],
+      "evidence": ["华山一派功夫，要点是在一个‘气’字"]
+    },
+    {
+      "name": "气宗",
+      "type": "门派分支",
+      "description": "主张气为主，剑为从，现掌华山门户",
+      "members_mentioned": ["岳不群", "岳夫人"],
+      "evidence": ["气是主，剑为从；气是纲，剑是目。"]
+    },
+    {
+      "name": "剑宗",
+      "type": "门派分支",
+      "description": "主张剑为主，气为从，玉女峰比剑失败后式微",
+      "members_mentioned": ["风清扬"],
+      "evidence": ["剑术一成，纵然内功平平，也能克敌致胜。"]
+    }
+  ],
+  "items": [
+    {
+      "name": "谪仙酒楼陈酒",
+      "type": "食物/酒水",
+      "owner_or_holder": "田伯光",
+      "description": "长安谪仙酒楼一百三十年陈酒，田伯光用来做诱饵",
+      "evidence": ["小弟在长安谪仙酒楼的地窖之中，取得两坛一百三十年的陈酒"]
+    },
+    {
+      "name": "剑鞘",
+      "type": "武器配件",
+      "owner_or_holder": "令狐冲",
+      "description": "令狐冲用来破解岳夫人长剑的工具",
+      "evidence": ["将剑鞘对准了岳夫人的来剑"]
+    }
+  ],
+  "skills": [
+    {
+      "name": "紫霞功",
+      "type": "内功",
+      "users": ["岳不群"],
+      "description": "华山派最高气功心法，华山九功第一",
+      "evidence": ["紫霞功是本门最高的气功心法"]
+    },
+    {
+      "name": "无双无对，宁氏一剑",
+      "type": "剑法",
+      "users": ["岳夫人", "令狐冲"],
+      "description": "岳夫人自创绝招，威力奇强",
+      "evidence": ["你将师娘所授那一招‘无双无对，宁氏一剑’练来瞧瞧。"]
+    },
+    {
+      "name": "有凤来仪",
+      "type": "剑法",
+      "users": ["令狐冲"],
+      "description": "华山派剑招，令狐冲使出时因想到破法而歪斜无力",
+      "evidence": ["好！‘有凤来仪’！"]
+    },
+    {
+      "name": "苍松迎客",
+      "type": "剑法",
+      "users": ["令狐冲"],
+      "description": "华山派剑招，令狐冲使出时劲道变弱",
+      "evidence": ["忽然间得个机会，使出一招‘苍松迎客’"]
+    },
+    {
+      "name": "冲灵剑法",
+      "type": "剑法",
+      "users": ["令狐冲", "岳灵珊"],
+      "description": "令狐冲与岳灵珊自创的剑法",
+      "evidence": ["你和冲儿不是创了一套冲灵剑法么？"]
+    },
+    {
+      "name": "快刀",
+      "type": "刀法",
+      "users": ["田伯光"],
+      "description": "田伯光刀法极快，势道沉猛",
+      "evidence": ["我这快刀，你三十招也接不下。"]
+    }
+  ],
+  "realms": [
+    {
+      "name": "华山九功，第一紫霞",
+      "type": "江湖称号/排名",
+      "description": "紫霞功在华山派武功中的地位",
+      "related_entities": ["紫霞功", "华山派"],
+      "evidence": ["自来有‘华山九功，第一紫霞’的说法"]
+    },
+    {
+      "name": "掌门大弟子",
+      "type": "门派身份",
+      "description": "令狐冲在华山派的地位",
+      "related_entities": ["令狐冲", "华山派"],
+      "evidence": ["你是本门大弟子，我和你师娘对你期望甚殷"]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "event_001",
+      "title": "岳不群夫妇探崖考校",
+      "event_type": "对话",
+      "participants": ["岳不群", "岳夫人", "令狐冲"],
+      "location": "思过崖",
+      "summary": "岳不群夫妇探望令狐冲，发现其内功退步，考校剑法时令狐冲出招怪异",
+      "impact": "引出气剑之争的话题",
+      "evidence": ["冲儿，你在思过崖上这几个月，到底在干什么？怎地内功非但没长进，反而后退了？"]
+    },
+    {
+      "event_id": "event_002",
+      "title": "令狐冲剑鞘夺剑",
+      "event_type": "战斗",
+      "participants": ["令狐冲", "岳夫人", "岳不群"],
+      "location": "思过崖",
+      "summary": "令狐冲用剑鞘使出石壁招数夺岳夫人长剑，岳不群震怒打耳光",
+      "impact": "令狐冲被指走上剑宗邪路",
+      "evidence": ["令狐冲顺手摸到腰间剑鞘，身子一矮，沉腰坐腿，将剑鞘对准了岳夫人的来剑。"]
+    },
+    {
+      "event_id": "event_003",
+      "title": "岳不群讲述气剑之争",
+      "event_type": "揭密",
+      "participants": ["岳不群", "令狐冲", "岳灵珊"],
+      "location": "思过崖",
+      "summary": "岳不群讲述华山派气宗与剑宗的历史恩怨及玉女峰大比剑",
+      "impact": "揭示华山派内斗历史，警告令狐冲",
+      "evidence": ["当年本门正邪之辨，曾闹得天覆地翻。"]
+    },
+    {
+      "event_id": "event_004",
+      "title": "田伯光携酒邀客",
+      "event_type": "相遇",
+      "participants": ["田伯光", "令狐冲"],
+      "location": "思过崖",
+      "summary": "田伯光用调虎离山计引开岳不群，带美酒上崖邀令狐冲下山见仪琳",
+      "impact": "引发令狐冲与田伯光连场比武",
+      "evidence": ["听说令狐兄在华山顶上坐牢，嘴里一定淡出鸟来，小弟在长安谪仙酒楼的地窖之中，取得两坛一百三十年的陈酒"]
+    },
+    {
+      "event_id": "event_005",
+      "title": "令狐冲洞中求学破刀",
+      "event_type": "战斗",
+      "participants": ["令狐冲", "田伯光"],
+      "location": "思过崖",
+      "summary": "令狐冲屡败于田伯光，多次退入后洞学习石壁上的五岳剑法及破解招式",
+      "impact": "令狐冲见识并运用了各派精妙剑招",
+      "evidence": ["钻入后洞，径到刻着衡山派剑法的石壁前去观看"]
+    },
+    {
+      "event_id": "event_006",
+      "title": "田伯光吐露中毒隐情",
+      "event_type": "揭密",
+      "participants": ["田伯光", "令狐冲"],
+      "location": "思过崖",
+      "summary": "田伯光展示身上死穴和剧毒，说明若请不动令狐冲将惨死",
+      "impact": "揭示田伯光被迫邀客的真相",
+      "evidence": ["田伯光给人在这里点了死穴，又下了剧毒，被迫来邀你去见那小师父。"]
+    },
+    {
+      "event_id": "event_007",
+      "title": "风清扬洞内发声",
+      "event_type": "相遇",
+      "participants": ["风清扬", "令狐冲", "田伯光"],
+      "location": "后洞",
+      "summary": "令狐冲谎称洞内有前辈高人，田伯光不信，此时洞内传出一个冷冷的声音",
+      "impact": "风清扬即将正式出场",
+      "evidence": ["忽听得身后有人冷冷地道：‘倘若我当真指点几招，难道还收拾不下你这小子？’"]
+    }
+  ],
+  "relationship_changes": [
+    {
+      "subject": "令狐冲",
+      "object": "岳不群",
+      "relation_before": "寄予厚望的大弟子",
+      "relation_after": "走上邪路令其失望的弟子",
+      "reason": "令狐冲内功退步且使出类似剑宗的怪招",
+      "evidence": ["你可知自己已经走上了邪路，眼见使会难以自拔么？"]
+    },
+    {
+      "subject": "田伯光",
+      "object": "仪琳",
+      "relation_before": "采花淫贼与猎物",
+      "relation_after": "敬畏的伪徒弟",
+      "reason": "被逼拜师且受制于剧毒",
+      "evidence": ["田某敬你是英雄好汉……被迫来邀你去见那小师父。"]
+    }
+  ],
+  "foreshadowing": [
+    {
+      "title": "风清扬现身",
+      "description": "洞内传出冷冷的声音，回应田伯光关于高手指点的猜测",
+      "possible_direction": "风清扬将传授令狐冲独孤九剑",
+      "evidence": ["倘若我当真指点几招，难道还收拾不下你这小子？"]
+    },
+    {
+      "title": "田伯光所中之毒与幕后指使",
+      "description": "田伯光被人点了死穴并下剧毒，被迫来请令狐冲",
+      "possible_direction": "幕后指使者可能是日月神教或相关势力",
+      "evidence": ["点穴下毒之人，那也不必提了。要解此死穴奇毒，除了下手之人，天下只怕唯有‘杀人名医’平一指一人"]
+    },
+    {
+      "title": "后洞石壁秘密",
+      "description": "石壁上刻有五岳剑法及破解之法，岳不群尚不知情",
+      "possible_direction": "五岳剑派剑法皆可破的秘密将引发江湖风波",
+      "evidence": ["后洞石壁上这些图形，这次没来得及跟师父师娘说"]
+    }
+  ],
+  "conflicts": [
+    {
+      "parties": ["气宗", "剑宗"],
+      "conflict_type": "门派恩怨",
+      "description": "华山派内部关于练气为主还是练剑为主的根本路线之争",
+      "status": "已解决",
+      "evidence": ["气是主，剑为从；气是纲，剑是目。"]
+    },
+    {
+      "parties": ["令狐冲", "田伯光"],
+      "conflict_type": "武力",
+      "description": "田伯光强邀令狐冲下山，令狐冲以比武拒之",
+      "status": "未解决",
+      "evidence": ["只须你挡得住我快刀三十招，田某拍拍屁股，立即走路"]
+    },
+    {
+      "parties": ["令狐冲", "岳不群"],
+      "conflict_type": "立场",
+      "description": "令狐冲受石壁影响出招似剑宗，岳不群认为其误入歧途",
+      "status": "暂缓",
+      "evidence": ["重则取你性命，轻则废去你全身武功，逐出门墙"]
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "令狐冲",
+      "change_type": "受伤",
+      "before": "正常",
+      "after": "被岳不群打耳光，双颊青紫",
+      "reason": "用剑鞘夺岳夫人长剑惹怒师父",
+      "evidence": ["令狐冲给丈夫击打之后，双颊高高肿起，全成青紫之色"]
+    },
+    {
+      "entity": "令狐冲",
+      "change_type": "失去物品",
+      "before": "有望获传紫霞功",
+      "after": "暂缓传授紫霞功",
+      "reason": "内功退步且走上邪路",
+      "evidence": ["我本想今日传你紫霞功的入门口诀……这件事眼下可得搁一搁了"]
+    },
+    {
+      "entity": "田伯光",
+      "change_type": "中毒",
+      "before": "正常",
+      "after": "身中剧毒死穴，一月后毒发",
+      "reason": "被神秘人点穴下毒",
+      "evidence": ["田伯光给人在这里点了死穴，又下了剧毒"]
+    }
+  ],
+  "evidence": [
+    {
+      "quote": "冲儿，你在思过崖上这几个月，到底在干什么？怎地内功非但没长进，反而后退了？",
+      "reason": "令狐冲内功退步"
+    },
+    {
+      "quote": "你可知自己已经走上了邪路，眼见使会难以自拔么？",
+      "reason": "岳不群指责令狐冲走剑宗路线"
+    },
+    {
+      "quote": "气是主，剑为从；气是纲，剑是目。",
+      "reason": "华山气宗的核心理念"
+    },
+    {
+      "quote": "当年本门正邪之辨，曾闹得天覆地翻。",
+      "reason": "华山气剑两宗之争的惨烈"
+    },
+    {
+      "quote": "小弟在长安谪仙酒楼的地窖之中，取得两坛一百三十年的陈酒",
+      "reason": "田伯光带酒上崖邀客"
+    },
+    {
+      "quote": "田伯光给人在这里点了死穴，又下了剧毒，被迫来邀你去见那小师父。",
+      "reason": "田伯光邀客的真实原因"
+    },
+    {
+      "quote": "钻入后洞，径到刻着衡山派剑法的石壁前去观看",
+      "reason": "令狐冲从石壁学剑"
+    },
+    {
+      "quote": "倘若我当真指点几招，难道还收拾不下你这小子？",
+      "reason": "风清扬即将出场的伏笔"
+    },
+    {
+      "quote": "令狐冲顺手摸到腰间剑鞘，身子一矮，沉腰坐腿，将剑鞘对准了岳夫人的来剑。",
+      "reason": "令狐冲使出石壁怪招夺剑"
+    },
+    {
+      "quote": "自来有‘华山九功，第一紫霞’的说法",
+      "reason": "紫霞功在华山派的地位"
+    }
+  ]
+}

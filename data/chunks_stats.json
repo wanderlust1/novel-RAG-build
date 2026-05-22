@@ -1,0 +1,12 @@
+{
+  "total_chunks": 4298,
+  "total_chapters": 40,
+  "chunk_size_config": 400,
+  "overlap_config": 80,
+  "char_count_min": 82,
+  "char_count_max": 399,
+  "char_count_avg": 333.7,
+  "chunks_per_chapter_min": 66,
+  "chunks_per_chapter_max": 171,
+  "chunks_per_chapter_avg": 107.5
+}

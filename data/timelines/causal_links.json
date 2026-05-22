@@ -1,0 +1,212 @@
+[
+  {
+    "cause_event_id": "event_ch_000013_0092",
+    "effect_event_id": "event_ch_000024_0173",
+    "relation_type": "escalation",
+    "reason": "第13章和第24章的事件虽然都是岳不群对令狐冲的斥责，但发生在不同时间、不同情境下，且冲突程度升级，从怀疑到彻底决裂，是独立的事件，存在升级关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000013_0092",
+    "effect_event_id": "event_ch_000027_0198",
+    "relation_type": "escalation",
+    "reason": "第13章的怀疑和第27章的比武是不同时间发生的独立事件，且冲突从言语质问升级为直接动手，存在升级关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000022_0158",
+    "effect_event_id": "event_ch_000039_0294",
+    "relation_type": "escalation",
+    "reason": "两次拒绝入教发生在不同章节和地点，第22章是初次拒绝，第39章是再次拒绝并导致更严重后果，是独立事件，存在升级关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000030_0221",
+    "effect_event_id": "event_ch_000031_0225",
+    "relation_type": "causal",
+    "reason": "童百熊被擒直接导致他被杀，两者是因果关系，但不是同一事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000031_0230",
+    "effect_event_id": "event_ch_000039_0294",
+    "relation_type": "escalation",
+    "reason": "第31章和第39章是两次独立的拒绝入教事件，第31章是初次拒绝，第39章是再次拒绝并引发更大冲突，存在升级关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000015_0110",
+    "effect_event_id": "event_ch_000024_0173",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，地点不同，内容不同：一个是救治，一个是斥责。但存在时间先后和情节延续关系，岳不群救醒令狐冲后，后续因令狐冲与魔教结交而斥责他。"
+  },
+  {
+    "cause_event_id": "event_ch_000015_0110",
+    "effect_event_id": "event_ch_000027_0198",
+    "relation_type": "escalation",
+    "reason": "两个事件发生在不同章节，内容不同：一个是救治，一个是战斗。但存在师徒关系恶化升级的因果关系，救治后岳不群对令狐冲不满逐渐加深，最终导致强行比武。"
+  },
+  {
+    "cause_event_id": "event_ch_000024_0173",
+    "effect_event_id": "event_ch_000027_0198",
+    "relation_type": "escalation",
+    "reason": "两个事件发生在不同章节，内容不同：一个是斥责，一个是战斗。但存在因果关系，斥责导致师徒关系决裂，升级为后来的强行比武。"
+  },
+  {
+    "cause_event_id": "event_ch_000027_0199",
+    "effect_event_id": "event_ch_000036_0267",
+    "relation_type": "escalation",
+    "reason": "两个事件发生在不同章节，内容不同：一次是误伤，一次是生死大战。但存在升级关系，误伤事件后矛盾加深，最终导致后来的大战。"
+  },
+  {
+    "cause_event_id": "event_ch_000031_0231",
+    "effect_event_id": "event_ch_000035_0261",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，地点不同，内容不同：一个是告别，一个是夜谈。但存在时间先后和感情延续关系，告别后再次相聚，感情加深。"
+  },
+  {
+    "cause_event_id": "event_ch_000029_0210",
+    "effect_event_id": "event_ch_000037_0275",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，内容不同：一个是加入恒山，一个是被吊。但存在情节延续关系，加入恒山后，后续发生被吊事件，揭示不戒的过去。"
+  },
+  {
+    "cause_event_id": "event_ch_000004_0023",
+    "effect_event_id": "event_ch_000012_0086",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，内容不同：一个是智胜，一个是结交。但存在时间先后和关系变化延续，智胜后两人再次相遇，从敌对转为结交。"
+  },
+  {
+    "cause_event_id": "event_ch_000010_0068",
+    "effect_event_id": "event_ch_000012_0086",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，内容不同：一个是初败，一个是结交。但存在时间先后和关系变化延续，初败后两人再次相遇，从敌对转为结交。"
+  },
+  {
+    "cause_event_id": "event_ch_000010_0070",
+    "effect_event_id": "event_ch_000012_0086",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，内容不同：前者是战斗，后者是结交。但存在延续关系，因为战斗中的相惜可能促成了后来的结交。"
+  },
+  {
+    "cause_event_id": "event_ch_000013_0092",
+    "effect_event_id": "event_ch_000034_0254",
+    "relation_type": "escalation",
+    "reason": "两个事件发生在不同时间，内容不同：前者是质问，后者是邀请。但存在升级关系，因为早期的怀疑导致了后来的裂痕加深。"
+  },
+  {
+    "cause_event_id": "event_ch_000019_0141",
+    "effect_event_id": "event_ch_000021_0150",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同章节，内容不同：前者是比剑，后者是吸内力。但存在延续关系，因为比剑后黑白子可能怀恨或再次相遇导致了吸内力事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000017_0126",
+    "effect_event_id": "event_ch_000028_0200",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同时间，内容不同：前者是养伤，后者是定情。但存在延续关系，因为养伤期间的感情积累导致了后来的定情。"
+  },
+  {
+    "cause_event_id": "event_ch_000013_0092",
+    "effect_event_id": "event_ch_000039_0289",
+    "relation_type": "escalation",
+    "reason": "两个事件发生在不同时间，内容不同：前者是质问，后者是擒拿逼问。但存在升级关系，因为早期的怀疑和隔阂最终升级为直接冲突。"
+  },
+  {
+    "cause_event_id": "event_ch_000015_0110",
+    "effect_event_id": "event_ch_000034_0254",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同时间，内容不同：前者是救治，后者是邀请。可能存在延续关系，因为救治体现了师徒情分，但后来的邀请却显示了关系变化。"
+  },
+  {
+    "cause_event_id": "event_ch_000017_0126",
+    "effect_event_id": "event_ch_000035_0261",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同时间，内容不同：前者是养伤，后者是夜谈。但存在延续关系，因为养伤期间的感情积累导致了后来的夜谈和感情升华。"
+  },
+  {
+    "cause_event_id": "event_ch_000024_0173",
+    "effect_event_id": "event_ch_000034_0254",
+    "relation_type": "continuation",
+    "reason": "两次对话体现师徒关系变化，第一次是严厉斥责并逐出师门，第二次是假意邀请，是关系发展的延续，但并非同一事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000027_0198",
+    "effect_event_id": "event_ch_000034_0254",
+    "relation_type": "continuation",
+    "reason": "第一次是比武冲突，第二次是假意邀请，体现师徒关系恶化，是延续关系，但非同一事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000028_0200",
+    "effect_event_id": "event_ch_000031_0231",
+    "relation_type": "continuation",
+    "reason": "山洞定情是感情确立，告别是后续分离，是感情线的延续，但时间、地点不同，是独立事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000028_0200",
+    "effect_event_id": "event_ch_000035_0261",
+    "relation_type": "continuation",
+    "reason": "山洞定情后感情加深，夜谈是进一步升华，是延续关系，但时间、地点不同，是独立事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000031_0231",
+    "effect_event_id": "event_ch_000040_0303",
+    "relation_type": "continuation",
+    "reason": "两个事件发生在不同时间点，第31章是告别，第40章是成婚，是感情发展的延续，不是同一事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000035_0261",
+    "effect_event_id": "event_ch_000040_0303",
+    "relation_type": "continuation",
+    "reason": "夜谈是感情加深的过程，成婚是结果，时间不同，事件独立但存在延续关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000008_0058",
+    "effect_event_id": "event_ch_000024_0176",
+    "relation_type": "escalation",
+    "reason": "第8章是决裂开始，第24章是误会加深后的指责，是关系恶化的升级，非同一事件。"
+  },
+  {
+    "cause_event_id": "event_ch_000024_0173",
+    "effect_event_id": "event_ch_000039_0289",
+    "relation_type": "escalation",
+    "reason": "事件a是岳不群斥责令狐冲并逐出师门，事件b是岳不群用渔网擒拿令狐冲夫妇，两者是师徒决裂后的冲突升级，存在因果关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000027_0199",
+    "effect_event_id": "event_ch_000037_0276",
+    "relation_type": "causal",
+    "reason": "事件a是令狐冲误伤岳不群，事件b是令狐冲推断岳不群为凶手，误伤事件可能促使令狐冲后来对岳不群产生怀疑，但推断主要基于仪琳等人的对话，因果关系较弱。"
+  },
+  {
+    "cause_event_id": "event_ch_000027_0198",
+    "effect_event_id": "event_ch_000039_0289",
+    "relation_type": "escalation",
+    "reason": "事件a是岳不群强战令狐冲，事件b是岳不群渔网擒令狐冲夫妇，两者是岳不群与令狐冲冲突的延续和升级。"
+  },
+  {
+    "cause_event_id": "event_ch_000036_0267",
+    "effect_event_id": "event_ch_000037_0276",
+    "relation_type": "causal",
+    "reason": "事件a是令狐冲大战岳不群并制住他，事件b是令狐冲推断岳不群为凶手，大战可能让令狐冲更了解岳不群的武功和为人，但推断主要基于其他线索。"
+  },
+  {
+    "cause_event_id": "event_ch_000005_0032",
+    "effect_event_id": "event_ch_000007_0048",
+    "relation_type": "continuation",
+    "reason": "争夺林平之导致他落入木高峰之手，后岳不群出手救下，进而拜师，存在先后延续关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000007_0050",
+    "effect_event_id": "event_ch_000008_0059",
+    "relation_type": "continuation",
+    "reason": "受罚面壁后，令狐冲在思过崖因感情打击生病，受罚是生病的前提。"
+  },
+  {
+    "cause_event_id": "event_ch_000016_0116",
+    "effect_event_id": "event_ch_000035_0255",
+    "relation_type": "escalation",
+    "reason": "事件A是林平之阻止他人杀余沧海，事件B是林平之亲自约战余沧海，是复仇的升级，存在因果关系。"
+  },
+  {
+    "cause_event_id": "event_ch_000032_0240",
+    "effect_event_id": "event_ch_000033_0241",
+    "relation_type": "continuation",
+    "reason": "事件A和事件B是桃谷六仙在封禅台大会上连续搅局，事件B是事件A的延续，但发生在不同章节，情节有发展，应保持分离并标注延续关系。"
+  }
+]
