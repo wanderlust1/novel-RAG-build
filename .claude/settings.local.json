@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(python3 *)",
-      "Bash(python *)"
+      "Bash(python *)",
+      "Bash(pip3 list *)",
+      "Bash(pip3 install *)"
     ]
   }
 }

@@ -79,7 +79,8 @@ def prepare_documents() -> list[dict[str, Any]]:
     # 2. 章节摘要
     summaries = load_jsonl(DATA_DIR / "chapter_summaries.jsonl")
     for s in summaries:
-        text = f"{s['title']}\n{s['summary']}"
+        ch_no = s["chapter_no"]
+        text = f"第{ch_no}章 {s['title']}\n{s['summary']}"
         docs.append({
             "doc_id": f"summary_{s['chapter_id']}",
             "doc_type": "chapter_summary",
@@ -93,13 +94,21 @@ def prepare_documents() -> list[dict[str, Any]]:
     # 3. 阶段摘要
     range_summaries = load_jsonl(DATA_DIR / "range_summaries.jsonl")
     for i, rs in enumerate(range_summaries):
+        range_label = rs.get("range", "")
+        range_type = rs.get("range_type", "")
+        prefix = ""
+        if range_type in ("per_5", "per_10"):
+            prefix = f"第{range_label}章摘要 前{range_label.split('-')[-1]}章 "
+        elif range_type == "full":
+            prefix = "全书主线摘要 "
+        text = f"{prefix}{rs.get('summary', '')}"
         docs.append({
             "doc_id": f"range_{i:03d}",
             "doc_type": "range_summary",
-            "text": rs.get("summary", ""),
+            "text": text,
             "metadata": {
-                "range": rs.get("range", ""),
-                "range_type": rs.get("range_type", ""),
+                "range": range_label,
+                "range_type": range_type,
             },
         })
 

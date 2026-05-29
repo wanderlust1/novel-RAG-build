@@ -1,0 +1,22 @@
+[
+  {"id": "q01", "category": "精确原文检索", "question": "令狐冲说'我学独孤九剑，是风清扬太师叔所授'是在什么情境下？", "expected_type": "chunk", "keywords": ["独孤九剑", "风清扬", "太师叔"]},
+  {"id": "q02", "category": "精确原文检索", "question": "任我行说'有人就有恩怨，有恩怨就有江湖'的原文", "expected_type": "chunk", "keywords": ["任我行", "恩怨", "江湖"]},
+  {"id": "q03", "category": "精确原文检索", "question": "岳不群使出辟邪剑法的描写", "expected_type": "chunk", "keywords": ["岳不群", "辟邪剑法"]},
+  {"id": "q04", "category": "人物首次出场", "question": "任盈盈第一次出场是在哪一章？", "expected_type": "entity", "keywords": ["任盈盈", "盈盈"]},
+  {"id": "q05", "category": "人物首次出场", "question": "东方不败第一次出现是什么时候？", "expected_type": "chunk", "keywords": ["东方不败"]},
+  {"id": "q06", "category": "物品首次出现", "question": "辟邪剑谱最早在哪里提到？", "expected_type": "chunk", "keywords": ["辟邪剑谱"]},
+  {"id": "q07", "category": "物品首次出现", "question": "独孤九剑是怎么来的？", "expected_type": "entity", "keywords": ["独孤九剑"]},
+  {"id": "q08", "category": "角色经历总结", "question": "令狐冲经历了哪些重大事件？", "expected_type": "character_arc", "keywords": ["令狐冲"]},
+  {"id": "q09", "category": "角色经历总结", "question": "林平之的命运变化过程", "expected_type": "character_arc", "keywords": ["林平之"]},
+  {"id": "q10", "category": "角色经历总结", "question": "岳不群是如何一步步暴露真面目的？", "expected_type": "character_arc", "keywords": ["岳不群"]},
+  {"id": "q11", "category": "组织关系", "question": "五岳剑派包括哪些门派？", "expected_type": "entity", "keywords": ["五岳剑派", "五岳"]},
+  {"id": "q12", "category": "组织关系", "question": "日月神教有哪些重要人物？", "expected_type": "entity", "keywords": ["日月神教"]},
+  {"id": "q13", "category": "跨章节剧情因果", "question": "令狐冲为什么被逐出华山派？", "expected_type": "event", "keywords": ["令狐冲", "华山派", "逐出"]},
+  {"id": "q14", "category": "跨章节剧情因果", "question": "林家灭门的原因是什么？", "expected_type": "event", "keywords": ["林家", "灭门", "辟邪剑谱"]},
+  {"id": "q15", "category": "跨章节剧情因果", "question": "岳不群为什么要嫁祸令狐冲？", "expected_type": "event", "keywords": ["岳不群", "嫁祸", "令狐冲"]},
+  {"id": "q16", "category": "伏笔埋下和回收", "question": "紫霞神功和辟邪剑谱有什么关系？", "expected_type": "chunk", "keywords": ["紫霞神功", "辟邪剑谱"]},
+  {"id": "q17", "category": "伏笔埋下和回收", "question": "岳不群为什么一直想得到辟邪剑谱？", "expected_type": "event", "keywords": ["岳不群", "辟邪剑谱"]},
+  {"id": "q18", "category": "某章节发生了什么", "question": "第5章发生了什么？", "expected_type": "chapter_summary", "keywords": ["治伤", "令狐冲"]},
+  {"id": "q19", "category": "某章节发生了什么", "question": "第20章的主要内容是什么？", "expected_type": "chapter_summary", "keywords": ["第20章", "入狱"]},
+  {"id": "q20", "category": "范围主线总结", "question": "前10章的主线剧情是什么？", "expected_type": "range_summary", "keywords": ["灭门", "林平之"]}
+]
